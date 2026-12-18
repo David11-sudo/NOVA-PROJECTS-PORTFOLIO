@@ -1,0 +1,574 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stock Market | GlobalYieldFx</title>
+  <meta name="title" content="Stock Market | GlobalYieldFx">
+  <meta name="description" content="Explore how GlobalYieldFx deploys investment capital across stock market opportunities and listed companies.">
+  <meta name="image" content="/img/og-image.png">
+  <meta property="og:title" content="Stock Market | GlobalYieldFx">
+  <meta property="og:description" content="Explore stock market investment opportunities through GlobalYieldFx.">
+  <meta property="og:url" content="https://globalyeildfx.org/stock-market">
+  <meta property="og:image" content="https://globalyeildfx.org/img/og-image.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Stock Market | GlobalYieldFx">
+  <meta name="twitter:description" content="Explore stock market investment opportunities through GlobalYieldFx.">
+  <meta name="twitter:image" content="https://globalyeildfx.org/img/og-image.png">
+  <link rel="canonical" href="https://globalyeildfx.org/stock-market">
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="manifest" href="/site.webmanifest">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <style>
+  html{overflow-x:hidden;scroll-behavior:smooth}
+  :root{--brand:#16C784;--brand-hover:#10A86B;--brand-secondary:#071B12;--brand-radius:15px;--dark:#050906;--nav-text:#B6C8BD;--body-bg:#050906;--muted:#8A9C91;--soft:rgba(22,199,132,.09);--line:rgba(255,255,255,.1);--footer-text:#8A9C91;--white:#0B110D;--white-soft:rgba(255,255,255,.82);--hero-dark:#050906;--hero-dark-soft:#071B12;--hero-line:rgba(22,199,132,.2);--hero-ring:rgba(22,199,132,.045);--hero-glow:rgba(22,199,132,.1);--card-shadow:rgba(0,0,0,.25);--dark-soft:#17221B;--dark-muted:#A0ADA5;--success:#16C784;--success-soft:rgba(22,199,132,.12);--gold:#FFC857;--gold-soft:rgba(255,200,87,.12);--blue:#60A5FA;--blue-soft:rgba(96,165,250,.12);--purple:#A78BFA;--purple-soft:rgba(167,139,250,.12);--chart-grid:rgba(255,255,255,.08);--chart-line:rgba(22,199,132,.9);--bs-body-font-family:"Poppins",Montserrat,sans-serif}
+  body{background:var(--body-bg);overflow-x:hidden;color:#F1F5F2;font-family:var(--bs-body-font-family)}
+  .brand-color{color:var(--brand)}
+  .btn-brand{background:var(--brand);border-color:var(--brand);color:#04130B;border-radius:var(--brand-radius)}
+  .btn-light{border-radius:var(--brand-radius);background:#17221B;border-color:rgba(255,255,255,.12);color:#F1F5F2}
+  .btn-brand,.btn-light{padding:.55rem 1.15rem;font-size:.82rem}
+  .btn-brand:hover{background:var(--brand-hover);border-color:var(--brand-hover);color:#04130B}
+  .btn-light:hover{background:#202E25;border-color:rgba(22,199,132,.3);color:#F1F5F2}
+  .nav-link{color:var(--nav-text)!important}
+  .nav-link:hover,.nav-link.active{color:var(--brand)!important}
+  .navbar-nav .nav-link{font-size:.82rem!important}
+  .footer{background:#030604;color:var(--footer-text)}
+  .shell-page{padding-top:74px}
+
+  .stock-hero{background:var(--dark);color:#F1F5F2;position:relative;overflow:hidden;padding:5rem 0 4rem}
+  .stock-hero::before{content:"";position:absolute;width:620px;height:620px;border:1px solid var(--hero-line);border-radius:50%;right:-230px;top:-270px}
+  .stock-hero::after{content:"";position:absolute;width:400px;height:400px;border:1px solid var(--hero-ring);border-radius:50%;left:-220px;bottom:-250px}
+  .stock-hero-content{position:relative;z-index:2}
+  .stock-eyebrow{display:inline-flex;align-items:center;gap:.5rem;border:1px solid var(--hero-line);background:var(--hero-dark-soft);color:var(--brand);border-radius:50rem;padding:.45rem .8rem;font-size:.72rem;font-weight:600}
+  .stock-title{font-size:clamp(2.2rem,5vw,4.7rem);line-height:1.02;font-weight:700;letter-spacing:-.05em;max-width:780px;color:#F1F5F2}
+  .stock-title span{color:var(--brand)}
+  .stock-copy{color:var(--muted);font-size:.98rem;line-height:1.9;max-width:650px}
+
+  .market-terminal{background:#0B110D;color:#F1F5F2;border:1px solid var(--hero-line);border-radius:24px;padding:1rem;box-shadow:0 25px 80px rgba(0,0,0,.45);position:relative}
+  .terminal-top{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--chart-grid);padding:.35rem .4rem .8rem;margin-bottom:.8rem}
+  .terminal-symbol{font-size:.8rem;font-weight:600;color:#F1F5F2}
+  .terminal-price{font-size:1.45rem;font-weight:700;color:#F1F5F2}
+  .terminal-change{color:#16C784;font-size:.7rem;font-weight:600}
+  .terminal-tools{display:flex;gap:.3rem}
+  .terminal-tools span{width:7px;height:7px;border-radius:50%;background:#445148}
+  .chart-area{height:245px;position:relative;overflow:hidden;background:linear-gradient(to bottom,rgba(22,199,132,.025),transparent)}
+  .chart-grid{position:absolute;inset:0;background:linear-gradient(to right,transparent 24.8%,var(--chart-grid) 25%,transparent 25.2%,transparent 49.8%,var(--chart-grid) 50%,transparent 50.2%,transparent 74.8%,var(--chart-grid) 75%,transparent 75.2%),linear-gradient(to bottom,transparent 19.8%,var(--chart-grid) 20%,transparent 20.2%,transparent 39.8%,var(--chart-grid) 40%,transparent 40.2%,transparent 59.8%,var(--chart-grid) 60%,transparent 60.2%,transparent 79.8%,var(--chart-grid) 80%,transparent 80.2%)}
+  .chart-svg{position:absolute;inset:12px 0 0;width:100%;height:220px}
+  .chart-fill{fill:rgba(22,199,132,.08)}
+  .chart-stroke{fill:none;stroke:var(--chart-line);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+  .chart-dot{fill:var(--brand);filter:drop-shadow(0 0 8px rgba(22,199,132,.5))}
+  .chart-axis{display:flex;justify-content:space-between;color:#8A9C91;font-size:.55rem;padding:.35rem .2rem 0}
+  .terminal-bottom{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;border-top:1px solid var(--chart-grid);margin-top:.7rem;padding-top:.8rem}
+  .terminal-stat span{display:block;color:#8A9C91;font-size:.52rem;text-transform:uppercase;letter-spacing:.05em}
+  .terminal-stat strong{font-size:.68rem;color:#F1F5F2}
+
+  .market-strip{background:#0B110D;color:#F1F5F2;border-bottom:1px solid var(--line)}
+  .market-strip-item{padding:1rem;border-right:1px solid var(--line)}
+  .market-strip-item:last-child{border-right:0}
+  .market-strip-item small{font-size:.62rem;color:var(--muted);display:block}
+  .market-strip-item strong{font-size:.78rem;color:#F1F5F2}
+  .positive{color:var(--success)!important}
+
+  .section-space{padding:5.5rem 0}
+  .section-label{color:var(--brand);font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+  .section-title{font-size:clamp(1.8rem,4vw,3rem);font-weight:700;letter-spacing:-.035em;color:#F1F5F2}
+  .section-copy{color:var(--muted);font-size:.9rem;line-height:1.85}
+
+  .market-card{background:#0B110D;color:#F1F5F2;border:1px solid var(--line);border-radius:20px;padding:1.4rem;height:100%;transition:.25s ease}
+  .market-card:hover{transform:translateY(-4px);border-color:rgba(22,199,132,.25);box-shadow:0 18px 40px var(--card-shadow)}
+  .market-icon{width:46px;height:46px;border-radius:14px;background:var(--soft);color:var(--brand);display:flex;align-items:center;justify-content:center;font-size:1.15rem}
+  .market-card h1,.market-card h2,.market-card h3,.market-card h4,.market-card h5,.market-card h6{color:#F1F5F2}
+  .market-card h5{font-size:1rem;font-weight:600}
+  .market-card p{color:var(--muted);font-size:.78rem;line-height:1.8;margin:0}
+
+  .dashboard-section{background:#030604;color:#F1F5F2;position:relative;overflow:hidden}
+  .dashboard-section::before{content:"";position:absolute;width:600px;height:600px;border-radius:50%;background:var(--hero-glow);filter:blur(80px);right:-300px;top:50%;transform:translateY(-50%)}
+  .dashboard-card{background:#0B110D;color:#F1F5F2;border:1px solid var(--hero-line);border-radius:22px;padding:1.25rem;height:100%;position:relative;z-index:1}
+  .dashboard-card h1,.dashboard-card h2,.dashboard-card h3,.dashboard-card h4,.dashboard-card h5,.dashboard-card h6{color:#F1F5F2}
+  .dashboard-card-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.1rem}
+  .dashboard-card-head span{font-size:.68rem;color:#8A9C91}
+  .dashboard-card-head strong{font-size:.8rem;color:#F1F5F2}
+  .mini-chart{height:120px;position:relative}
+  .mini-chart svg{width:100%;height:100%}
+  .mini-chart path{fill:none;stroke:var(--brand);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+  .mini-bars{height:120px;display:flex;align-items:end;gap:.45rem}
+  .mini-bars span{flex:1;background:var(--brand);opacity:.75;border-radius:4px 4px 0 0}
+  .market-list{display:flex;flex-direction:column;gap:.65rem}
+  .market-row{display:flex;align-items:center;justify-content:space-between;padding:.65rem .7rem;background:#121A15;border:1px solid rgba(255,255,255,.05);border-radius:12px}
+  .market-row-left{display:flex;align-items:center;gap:.65rem}
+  .market-badge{width:30px;height:30px;border-radius:9px;background:#202A23;display:flex;align-items:center;justify-content:center;color:var(--brand);font-size:.7rem}
+  .market-row small{display:block;color:#8A9C91;font-size:.55rem}
+  .market-row strong{font-size:.68rem;color:#F1F5F2}
+  .market-row-right{text-align:right}
+  .market-row-right span{display:block;color:#16C784;font-size:.6rem;font-weight:600}
+  .market-row-right strong{font-size:.67rem;color:#F1F5F2}
+
+  .process-number{width:38px;height:38px;border-radius:12px;background:var(--brand);color:#04130B;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700}
+  .process-card{border:1px solid var(--line);border-radius:18px;padding:1.2rem;background:#0B110D;color:#F1F5F2;height:100%}
+  .process-card h1,.process-card h2,.process-card h3,.process-card h4,.process-card h5,.process-card h6{color:#F1F5F2}
+  .process-card h6{font-size:.85rem;font-weight:600}
+  .process-card p{font-size:.74rem;line-height:1.75;color:var(--muted);margin:0}
+
+  .risk-box{background:rgba(22,199,132,.07);border:1px solid var(--hero-line);border-radius:22px;padding:2rem;color:#F1F5F2}
+  .risk-box h1,.risk-box h2,.risk-box h3,.risk-box h4,.risk-box h5,.risk-box h6{color:#F1F5F2}
+  .risk-box h5{font-size:1rem}
+  .risk-box p,.risk-box li{font-size:.75rem;line-height:1.8;color:var(--muted)}
+  .risk-box ul{margin-bottom:0}
+
+  .cta-box{background:linear-gradient(135deg,#030604,#071B12);border:1px solid var(--hero-line);border-radius:28px;padding:3rem;color:#F1F5F2;position:relative;overflow:hidden}
+  .cta-box h1,.cta-box h2,.cta-box h3,.cta-box h4,.cta-box h5,.cta-box h6{color:#F1F5F2}
+  .cta-box p{color:var(--muted)}
+  .cta-box::after{content:"";position:absolute;width:280px;height:280px;border-radius:50%;border:1px solid var(--hero-line);right:-100px;top:-120px}
+  .cta-box>*{position:relative;z-index:1}
+
+  @media(max-width:991.98px){
+  .stock-hero{padding:4rem 0 3rem}
+  .market-strip-item{border-right:0;border-bottom:1px solid var(--line)}
+  .market-strip-item:last-child{border-bottom:0}
+  }
+  @media(max-width:575.98px){
+  .stock-title{font-size:2.5rem}
+  .terminal-bottom{grid-template-columns:repeat(2,1fr)}
+  .section-space{padding:4rem 0}
+  .cta-box{padding:2rem}
+  }
+
+  #preloader{background-color:#050906;height:100%;width:100%;position:fixed;margin-top:0;top:0;z-index:9999}
+  #preloader .loader .loader-container{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:100px;height:100px;border:3px solid var(--line);border-radius:50%}
+  #preloader .loader .loader-container::before{position:absolute;content:"";display:block;top:50%;left:50%;transform:translate(-50%,-50%);width:100px;height:100px;border-top:3px solid var(--brand);border-radius:50%;animation:loaderspin 1.8s infinite ease-in-out}
+  #preloader .loader .loader-icon{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:80px;text-align:center}
+  #preloader .loader .loader-icon img{width:55px;height:55px;object-fit:contain;margin:0 auto;animation:loaderpulse alternate 900ms infinite}
+  @keyframes loaderspin{0%{transform:translate(-50%,-50%) rotate(0deg)}100%{transform:translate(-50%,-50%) rotate(360deg)}}
+  @keyframes loaderpulse{0%{transform:scale(1)}100%{transform:scale(1.2)}}
+
+  .ewp-live-support{position:fixed;left:22px;bottom:24px;z-index:9999;display:flex;flex-direction:column;align-items:flex-start;gap:10px;pointer-events:none}
+  .ewp-live-support-icon{pointer-events:auto;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--brand);color:#04130B;font-size:1.15rem;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.3);transition:.2s}
+  .ewp-live-support-icon:hover{background:var(--brand-hover);color:#04130B;transform:translateY(-2px)}
+  .ewp-live-support-box{width:235px;padding:14px;border:1px solid var(--line);border-radius:13px;background:#0B110D;box-shadow:0 10px 30px rgba(0,0,0,.35);opacity:0;visibility:hidden;transform:translateY(12px);pointer-events:none;transition:opacity .35s ease,transform .35s ease,visibility .35s ease}
+  .ewp-live-support-box.show{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto}
+  .ewp-live-support-message{display:flex;flex-direction:column;gap:3px;margin-bottom:11px}
+  .ewp-live-support-message strong{color:#F1F5F2;font-size:.72rem;font-weight:650}
+  .ewp-live-support-message span{color:#8A9C91;font-size:.58rem;line-height:1.5}
+  .ewp-live-support-btn{pointer-events:auto;display:flex;align-items:center;justify-content:center;width:100%;height:34px;border-radius:8px;background:var(--brand);color:#04130B;font-size:.58rem;font-weight:600;text-decoration:none;transition:.2s}
+  .ewp-live-support-btn:hover{background:var(--brand-hover);color:#04130B}
+  @media(max-width:575.98px){
+  .ewp-live-support{right:15px;bottom:78px}
+  .ewp-live-support-icon{width:50px;height:50px;font-size:1.05rem}
+  .ewp-live-support-box{width:220px}
+  }
+  </style>
+</head>
+<body>
+  <div id="preloader">
+    <div id="loader" class="loader">
+      <div class="loader-container">
+        <div class="loader-icon">
+          <img src="/img/og-image.png" alt="GlobalYieldFx">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg bg-white border-bottom fixed-top">
+    <div class="container py-2">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="/">
+        <img src="/img/logo.png" alt="GlobalYieldFx" style="height:35px;width:auto;object-fit:contain;">
+      </a>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto gap-lg-3">
+          <li class="nav-item"><a class="nav-link fw-medium" href="/index">Home</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="/about">About</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="/crypto-assets">Crypto Assets</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="/agriculture">Agriculture</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="/oil-and-gas">Oil &amp; Gas</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium active" href="/stock-market">Stock Market</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="/index#plans">Plans</a></li>
+        </ul>
+        <div class="d-flex flex-column flex-lg-row gap-2 mt-3 mt-lg-0">
+          <a href="/login" class="btn btn-light px-4">Sign In</a>
+          <a href="/signup" class="btn btn-brand px-4">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="shell-page">
+    <section class="stock-hero">
+      <div class="container stock-hero-content">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6" data-aos="fade-right">
+            <div class="stock-eyebrow mb-4"><i class="bi bi-graph-up-arrow"></i> Stock Market Opportunities</div>
+            <h1 class="stock-title mb-4">Following markets. <span>Deploying capital.</span> Building opportunity.</h1>
+            <p class="stock-copy mb-4">GlobalYieldFx can deploy investment capital into selected stock market opportunities as part of its broader investment strategy. Our approach is built around market research, asset selection and disciplined capital allocation.</p>
+            <div class="d-flex flex-column flex-sm-row gap-2">
+              <a href="/index#plans" class="btn btn-brand px-4 py-3">Explore Investment Plans <i class="bi bi-arrow-up-right ms-1"></i></a>
+              <a href="#how-it-works" class="btn btn-outline-light px-4 py-3" style="border-radius:var(--brand-radius);font-size:.82rem;">How It Works</a>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <div class="market-terminal">
+              <div class="terminal-top">
+                <div>
+                  <div class="terminal-symbol">MARKET OVERVIEW</div>
+                  <div class="d-flex align-items-center gap-2"><span class="terminal-price">24,682.41</span><span class="terminal-change">+1.84%</span></div>
+                </div>
+                <div class="terminal-tools"><span></span><span></span><span></span></div>
+              </div>
+              <div class="chart-area">
+                <div class="chart-grid"></div>
+                <svg class="chart-svg" viewBox="0 0 700 220" preserveAspectRatio="none" aria-hidden="true">
+                  <path class="chart-fill" d="M0 180 L45 168 L80 176 L120 142 L160 151 L200 120 L240 132 L280 105 L320 119 L360 87 L400 102 L440 70 L480 92 L520 58 L560 75 L600 45 L640 62 L700 25 L700 220 L0 220 Z"></path>
+                  <path class="chart-stroke" d="M0 180 L45 168 L80 176 L120 142 L160 151 L200 120 L240 132 L280 105 L320 119 L360 87 L400 102 L440 70 L480 92 L520 58 L560 75 L600 45 L640 62 L700 25"></path>
+                  <circle class="chart-dot" cx="600" cy="45" r="5"></circle>
+                </svg>
+              </div>
+              <div class="chart-axis"><span>09:30</span><span>11:00</span><span>12:30</span><span>14:00</span><span>16:00</span></div>
+              <div class="terminal-bottom">
+                <div class="terminal-stat"><span>Open</span><strong>24,238.20</strong></div>
+                <div class="terminal-stat"><span>High</span><strong>24,740.80</strong></div>
+                <div class="terminal-stat"><span>Low</span><strong>24,106.15</strong></div>
+                <div class="terminal-stat"><span>Volume</span><strong>18.42M</strong></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="market-strip">
+      <div class="container">
+        <div class="row g-0">
+          <div class="col-6 col-lg-3 market-strip-item"><small>Market Activity</small><strong>Equities <span class="positive">+1.84%</span></strong></div>
+          <div class="col-6 col-lg-3 market-strip-item"><small>Technology</small><strong>Growth <span class="positive">+2.16%</span></strong></div>
+          <div class="col-6 col-lg-3 market-strip-item"><small>Financials</small><strong>Banking <span class="positive">+0.92%</span></strong></div>
+          <div class="col-6 col-lg-3 market-strip-item"><small>Consumer</small><strong>Markets <span class="positive">+1.31%</span></strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space">
+      <div class="container">
+        <div class="row align-items-end g-4 mb-5">
+          <div class="col-lg-7">
+            <div class="section-label mb-2">Inside the market</div>
+            <h2 class="section-title mb-3">A closer look at how stock opportunities can fit into our strategy.</h2>
+          </div>
+          <div class="col-lg-5">
+            <p class="section-copy mb-0">Stock markets provide access to businesses across different industries and regions. Our role is to assess opportunities and determine where investment capital may be allocated based on our strategy.</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3" data-aos="fade-up">
+            <div class="market-card">
+              <div class="market-icon mb-4"><i class="bi bi-bar-chart-line"></i></div>
+              <h5>Market Research</h5>
+              <p>We monitor market conditions, company performance, industry developments and broader economic factors.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="80">
+            <div class="market-card">
+              <div class="market-icon mb-4"><i class="bi bi-buildings"></i></div>
+              <h5>Company Exposure</h5>
+              <p>Capital may be allocated toward selected listed companies and market opportunities across different sectors.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="160">
+            <div class="market-card">
+              <div class="market-icon mb-4"><i class="bi bi-pie-chart"></i></div>
+              <h5>Diversification</h5>
+              <p>Different companies, sectors and market exposures can help create a broader investment allocation.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="240">
+            <div class="market-card">
+              <div class="market-icon mb-4"><i class="bi bi-arrow-repeat"></i></div>
+              <h5>Active Review</h5>
+              <p>Market positions and opportunities can be reviewed as conditions change and new opportunities emerge.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dashboard-section section-space">
+      <div class="container position-relative" style="z-index:2">
+        <div class="row align-items-end g-4 mb-5">
+          <div class="col-lg-7">
+            <div class="section-label mb-2">Market intelligence</div>
+            <h2 class="section-title mb-3 text-white">Built around market data, movement and disciplined allocation.</h2>
+          </div>
+          <div class="col-lg-5">
+            <p class="section-copy text-white-50 mb-0">The visuals below illustrate the type of market information that can be monitored when assessing stock market opportunities. They are illustrative and are not live investment recommendations.</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div class="dashboard-card">
+              <div class="dashboard-card-head">
+                <div><span>MARKET TREND</span><strong class="d-block text-white mt-1">Equity Market Movement</strong></div>
+                <span class="text-success">Positive session</span>
+              </div>
+              <div class="mini-chart">
+                <svg viewBox="0 0 700 120" preserveAspectRatio="none">
+                  <path d="M0 100 L35 91 L70 96 L105 72 L140 82 L175 65 L210 73 L245 52 L280 62 L315 43 L350 50 L385 31 L420 42 L455 25 L490 35 L525 17 L560 27 L595 12 L630 21 L665 7 L700 14"></path>
+                </svg>
+              </div>
+              <div class="d-flex justify-content-between border-top pt-3" style="border-color:var(--chart-grid)!important">
+                <span class="small text-white-50">Session trend</span>
+                <span class="small text-success">+4.72% illustrative</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="dashboard-card">
+              <div class="dashboard-card-head">
+                <div><span>WATCHLIST</span><strong class="d-block text-white mt-1">Market Sectors</strong></div>
+                <i class="bi bi-three-dots text-white-50"></i>
+              </div>
+              <div class="market-list">
+                <div class="market-row">
+                  <div class="market-row-left"><div class="market-badge"><i class="bi bi-cpu"></i></div><div><small>Sector</small><strong>Technology</strong></div></div>
+                  <div class="market-row-right"><strong>+2.16%</strong><span>Momentum</span></div>
+                </div>
+                <div class="market-row">
+                  <div class="market-row-left"><div class="market-badge"><i class="bi bi-bank"></i></div><div><small>Sector</small><strong>Financials</strong></div></div>
+                  <div class="market-row-right"><strong>+0.92%</strong><span>Stable</span></div>
+                </div>
+                <div class="market-row">
+                  <div class="market-row-left"><div class="market-badge"><i class="bi bi-cart3"></i></div><div><small>Sector</small><strong>Consumer</strong></div></div>
+                  <div class="market-row-right"><strong>+1.31%</strong><span>Active</span></div>
+                </div>
+                <div class="market-row">
+                  <div class="market-row-left"><div class="market-badge"><i class="bi bi-heart-pulse"></i></div><div><small>Sector</small><strong>Healthcare</strong></div></div>
+                  <div class="market-row-right"><strong>+0.68%</strong><span>Stable</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="dashboard-card">
+              <div class="dashboard-card-head">
+                <div><span>MARKET ACTIVITY</span><strong class="d-block text-white mt-1">Illustrative Volume</strong></div>
+                <i class="bi bi-activity text-warning"></i>
+              </div>
+              <div class="mini-bars">
+                <span style="height:35%"></span><span style="height:55%"></span><span style="height:42%"></span><span style="height:75%"></span><span style="height:58%"></span><span style="height:88%"></span><span style="height:65%"></span><span style="height:96%"></span><span style="height:72%"></span><span style="height:84%"></span><span style="height:100%"></span><span style="height:79%"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="dashboard-card">
+              <div class="dashboard-card-head">
+                <div><span>ALLOCATION VIEW</span><strong class="d-block text-white mt-1">Diversified Market Exposure</strong></div>
+                <span>Illustrative</span>
+              </div>
+              <div class="row g-3">
+                <div class="col-6 col-md-3"><div class="p-3 rounded-4" style="background:#181818"><small class="text-white-50 d-block" style="font-size:.55rem">Technology</small><strong class="text-white d-block mt-1">32%</strong></div></div>
+                <div class="col-6 col-md-3"><div class="p-3 rounded-4" style="background:#181818"><small class="text-white-50 d-block" style="font-size:.55rem">Financials</small><strong class="text-white d-block mt-1">24%</strong></div></div>
+                <div class="col-6 col-md-3"><div class="p-3 rounded-4" style="background:#181818"><small class="text-white-50 d-block" style="font-size:.55rem">Consumer</small><strong class="text-white d-block mt-1">22%</strong></div></div>
+                <div class="col-6 col-md-3"><div class="p-3 rounded-4" style="background:#181818"><small class="text-white-50 d-block" style="font-size:.55rem">Other</small><strong class="text-white d-block mt-1">22%</strong></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="section-space">
+      <div class="container">
+        <div class="row align-items-end g-4 mb-5">
+          <div class="col-lg-7">
+            <div class="section-label mb-2">How it works</div>
+            <h2 class="section-title mb-3">Your investment plan comes first. Market deployment happens behind the scenes.</h2>
+          </div>
+          <div class="col-lg-5">
+            <p class="section-copy mb-0">Customers invest through an GlobalYieldFx plan. The company then determines how capital may be allocated across suitable opportunities, including stock market exposure.</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3" data-aos="fade-up">
+            <div class="process-card">
+              <div class="process-number mb-4">01</div>
+              <h6>Choose a plan</h6>
+              <p>Select an investment plan based on the available terms and your intended investment amount.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="80">
+            <div class="process-card">
+              <div class="process-number mb-4">02</div>
+              <h6>Invest capital</h6>
+              <p>Your funds are placed into the selected GlobalYieldFx investment plan.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="160">
+            <div class="process-card">
+              <div class="process-number mb-4">03</div>
+              <h6>Capital deployment</h6>
+              <p>The company can allocate investment capital toward selected stock market opportunities and other activities.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="240">
+            <div class="process-card">
+              <div class="process-number mb-4">04</div>
+              <h6>Investment activity</h6>
+              <p>Market performance and underlying investment activity contribute to the overall investment strategy and results.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pb-5">
+      <div class="container">
+        <div class="risk-box">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-5">
+              <div class="section-label mb-2">Important consideration</div>
+              <h5 class="mb-0">Stock markets involve market risk and prices can move in either direction.</h5>
+            </div>
+            <div class="col-lg-7">
+              <p class="mb-2">Stock market activity can be affected by company performance, economic conditions, interest rates, investor sentiment, geopolitical events and other factors.</p>
+              <ul class="ps-3">
+                <li>Past market performance does not guarantee future results.</li>
+                <li>Investment values can rise or fall.</li>
+                <li>Illustrative charts and figures on this page are not live market data or guarantees of performance.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pb-5">
+      <div class="container">
+        <div class="cta-box">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <div class="section-label mb-2">Explore your options</div>
+              <h2 class="h1 fw-bold mb-3">Choose an investment plan and let your capital work across opportunities.</h2>
+              <p class="text-white-50 mb-0">Explore the available GlobalYieldFx plans and learn how your investment can participate in our broader strategy.</p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a href="/index#plans" class="btn btn-brand px-4 py-3">View Investment Plans <i class="bi bi-arrow-right ms-1"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <div class="d-flex align-items-center gap-2 text-white mb-3">
+            <img src="/img/logo2.png" alt="GlobalYieldFx" style="height:35px;width:auto;object-fit:contain;">
+          </div>
+          <p class="small text-white-50 mb-0">An investment platform providing access to opportunities across agriculture, gold, stocks, crypto assets and short-term financing.</p>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h6 class="text-white">Company</h6>
+          <a href="/" class="d-block text-white-50 text-decoration-none small mb-2">Home</a>
+          <a href="/about" class="d-block text-white-50 text-decoration-none small mb-2">About</a>
+          <a href="/index#plans" class="d-block text-white-50 text-decoration-none small mb-2">Plans</a>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h6 class="text-white">Investments</h6>
+          <a href="/crypto-assets" class="d-block text-white-50 text-decoration-none small mb-2">Crypto Assets</a>
+          <a href="/agriculture" class="d-block text-white-50 text-decoration-none small mb-2">Agriculture</a>
+          <a href="/oil-and-gas" class="d-block text-white-50 text-decoration-none small mb-2">Oil &amp; Gas</a>
+          <a href="/stock-market" class="d-block text-white-50 text-decoration-none small mb-2">Stock Market</a>
+          <a href="/gold" class="d-block text-white-50 text-decoration-none small mb-2">Gold</a>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <h6 class="text-white">Your Goals. Our Commitment.</h6>
+          <p class="small text-white-50 mb-0">We provide an investment platform where customers can choose plans and manage their investment activity through one account.</p>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <div class="d-flex flex-column flex-md-row justify-content-between gap-2 small text-white-50">
+        <span>© 2026 GlobalYieldFx. All rights reserved.</span>
+        <span><a href="/privacy" class="text-white-50 text-decoration-none">Privacy</a> · <a href="/terms" class="text-white-50 text-decoration-none">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="ewp-live-support">
+      <div class="ewp-live-support-box">
+          <div class="ewp-live-support-message">
+              <strong>Do you need help?</strong>
+              <span>Create an account to access our support team, or contact us directly on WhatsApp.</span>
+          </div>
+          <div class="d-flex gap-2 flex-wrap">
+              <a href="/signup" class="ewp-live-support-btn">Create my account</a>
+              <a href="https://wa.me/447536636749" target="_blank" rel="noopener" class="ewp-live-support-btn" style="background:#fff!important;color:#555!important;border:1px solid #555!important;">
+                  <i class="bi bi-whatsapp me-1"></i> WhatsApp
+              </a>
+          </div>
+      </div>
+      <a href="#" class="ewp-live-support-icon" aria-label="Live support">
+          <i class="bi bi-chat-dots-fill"></i>
+      </a>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script>
+  function preloader(){$('#preloader').delay(0).fadeOut();}
+  $(window).on('load',function(){preloader();});
+  </script>
+  <script>
+  AOS.init({once:true,offset:80,duration:500,easing:'ease-out-cubic'});
+  </script>
+  <script>
+  (() => {
+      const box = document.querySelector('.ewp-live-support-box');
+      const icon = document.querySelector('.ewp-live-support-icon');
+      if (!box || !icon) return;
+
+      let timer;
+
+      const showBox = () => {
+          box.classList.add('show');
+          clearTimeout(timer);
+          timer = setTimeout(() => box.classList.remove('show'), 7000);
+      };
+
+      const toggleBox = () => {
+          if (box.classList.contains('show')) {
+              box.classList.remove('show');
+              clearTimeout(timer);
+          } else {
+              showBox();
+          }
+      };
+
+      icon.addEventListener('click', e => {
+          e.preventDefault();
+          toggleBox();
+      });
+
+      setTimeout(showBox, 3500);
+      setInterval(showBox, 18000);
+  })();
+  </script>
+</body>
+</html>
+

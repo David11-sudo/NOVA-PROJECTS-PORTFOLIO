@@ -1,0 +1,1447 @@
+{
+  "tool": "NOVA Website Intelligence Pro",
+  "target": "https://GLOBALYEILDFX.ORG",
+  "created_at": "2026-12-14T04:56:32.663709+00:00",
+  "pages_scanned": 14,
+  "assets_downloaded": 33,
+  "bytes_downloaded": 3337808,
+  "technologies_detected": [
+    "Bootstrap"
+  ],
+  "security_headers": {
+    "Strict-Transport-Security": "Not observed",
+    "Content-Security-Policy": "Not observed",
+    "X-Content-Type-Options": "Not observed",
+    "X-Frame-Options": "Not observed",
+    "Referrer-Policy": "Not observed",
+    "Permissions-Policy": "Not observed"
+  },
+  "discovery_files": {
+    "robots.txt": {
+      "status": "Not available",
+      "saved_as": ""
+    },
+    "sitemap.xml": {
+      "status": "Not available",
+      "saved_as": ""
+    }
+  },
+  "pages": [
+    {
+      "url": "https://GLOBALYEILDFX.ORG",
+      "final_url": "https://globalyeildfx.org/",
+      "status": 200,
+      "title": "GlobalYieldFx | Invest Across Markets and Real Assets",
+      "description": "GlobalYieldFx provides access to investment opportunities across agriculture, gold, stocks, crypto assets and short-term financing.",
+      "saved_as": "website_files\\index.html",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Trade Securely. Guaranteed Payouts on Investments."
+        },
+        {
+          "tag": "h2",
+          "text": "Different markets. One investment platform."
+        },
+        {
+          "tag": "h5",
+          "text": "Agriculture"
+        },
+        {
+          "tag": "h5",
+          "text": "Oil & Gas"
+        },
+        {
+          "tag": "h5",
+          "text": "Gold"
+        },
+        {
+          "tag": "h5",
+          "text": "Stock Market"
+        },
+        {
+          "tag": "h5",
+          "text": "Crypto Assets"
+        },
+        {
+          "tag": "h5",
+          "text": "Short-Term Financing"
+        },
+        {
+          "tag": "h5",
+          "text": "Diversified Exposure"
+        },
+        {
+          "tag": "h2",
+          "text": "From account creation to investment returns."
+        },
+        {
+          "tag": "h5",
+          "text": "Create your account"
+        },
+        {
+          "tag": "h5",
+          "text": "Fund your wallet"
+        },
+        {
+          "tag": "h5",
+          "text": "Select a plan"
+        },
+        {
+          "tag": "h5",
+          "text": "Track your account"
+        },
+        {
+          "tag": "h2",
+          "text": "Choose the plan that matches your capital."
+        },
+        {
+          "tag": "h5",
+          "text": "Available payment methods."
+        },
+        {
+          "tag": "h2",
+          "text": "Keep your investments, balances and activity in one place."
+        },
+        {
+          "tag": "h3",
+          "text": "$12,480.00"
+        },
+        {
+          "tag": "h2",
+          "text": "What our customers say."
+        },
+        {
+          "tag": "h2",
+          "text": "Understand the platform before you start."
+        },
+        {
+          "tag": "h2",
+          "text": "What is GlobalYieldFx?"
+        },
+        {
+          "tag": "h2",
+          "text": "How does GlobalYieldFx generate income?"
+        },
+        {
+          "tag": "h2",
+          "text": "What investment areas are available?"
+        },
+        {
+          "tag": "h2",
+          "text": "How do I get started?"
+        },
+        {
+          "tag": "h2",
+          "text": "Where can I see my investment activity?"
+        },
+        {
+          "tag": "h2",
+          "text": "Create your account and explore the investment platform."
+        },
+        {
+          "tag": "h6",
+          "text": "Company"
+        },
+        {
+          "tag": "h6",
+          "text": "Investments"
+        },
+        {
+          "tag": "h6",
+          "text": "Your Goals. Our Commitment."
+        },
+        {
+          "tag": "h5",
+          "text": "A Message to Our Investors"
+        }
+      ],
+      "links_found": 42,
+      "assets_found": 18
+    },
+    {
+      "url": "https://globalyeildfx.org/",
+      "final_url": "https://globalyeildfx.org/",
+      "status": 200,
+      "title": "GlobalYieldFx | Invest Across Markets and Real Assets",
+      "description": "GlobalYieldFx provides access to investment opportunities across agriculture, gold, stocks, crypto assets and short-term financing.",
+      "saved_as": "website_files\\index.html",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Trade Securely. Guaranteed Payouts on Investments."
+        },
+        {
+          "tag": "h2",
+          "text": "Different markets. One investment platform."
+        },
+        {
+          "tag": "h5",
+          "text": "Agriculture"
+        },
+        {
+          "tag": "h5",
+          "text": "Oil & Gas"
+        },
+        {
+          "tag": "h5",
+          "text": "Gold"
+        },
+        {
+          "tag": "h5",
+          "text": "Stock Market"
+        },
+        {
+          "tag": "h5",
+          "text": "Crypto Assets"
+        },
+        {
+          "tag": "h5",
+          "text": "Short-Term Financing"
+        },
+        {
+          "tag": "h5",
+          "text": "Diversified Exposure"
+        },
+        {
+          "tag": "h2",
+          "text": "From account creation to investment returns."
+        },
+        {
+          "tag": "h5",
+          "text": "Create your account"
+        },
+        {
+          "tag": "h5",
+          "text": "Fund your wallet"
+        },
+        {
+          "tag": "h5",
+          "text": "Select a plan"
+        },
+        {
+          "tag": "h5",
+          "text": "Track your account"
+        },
+        {
+          "tag": "h2",
+          "text": "Choose the plan that matches your capital."
+        },
+        {
+          "tag": "h5",
+          "text": "Available payment methods."
+        },
+        {
+          "tag": "h2",
+          "text": "Keep your investments, balances and activity in one place."
+        },
+        {
+          "tag": "h3",
+          "text": "$12,480.00"
+        },
+        {
+          "tag": "h2",
+          "text": "What our customers say."
+        },
+        {
+          "tag": "h2",
+          "text": "Understand the platform before you start."
+        },
+        {
+          "tag": "h2",
+          "text": "What is GlobalYieldFx?"
+        },
+        {
+          "tag": "h2",
+          "text": "How does GlobalYieldFx generate income?"
+        },
+        {
+          "tag": "h2",
+          "text": "What investment areas are available?"
+        },
+        {
+          "tag": "h2",
+          "text": "How do I get started?"
+        },
+        {
+          "tag": "h2",
+          "text": "Where can I see my investment activity?"
+        },
+        {
+          "tag": "h2",
+          "text": "Create your account and explore the investment platform."
+        },
+        {
+          "tag": "h6",
+          "text": "Company"
+        },
+        {
+          "tag": "h6",
+          "text": "Investments"
+        },
+        {
+          "tag": "h6",
+          "text": "Your Goals. Our Commitment."
+        },
+        {
+          "tag": "h5",
+          "text": "A Message to Our Investors"
+        }
+      ],
+      "links_found": 42,
+      "assets_found": 18
+    },
+    {
+      "url": "https://globalyeildfx.org/index",
+      "final_url": "https://globalyeildfx.org/index",
+      "status": 200,
+      "title": "Under Maintenance",
+      "description": "",
+      "saved_as": "website_files\\index.html",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "We'll Be Back Soon."
+        },
+        {
+          "tag": "h3",
+          "text": "We're making improvements"
+        },
+        {
+          "tag": "h3",
+          "text": "Your data remains safe"
+        }
+      ],
+      "links_found": 0,
+      "assets_found": 2
+    },
+    {
+      "url": "https://globalyeildfx.org/about",
+      "final_url": "https://globalyeildfx.org/about",
+      "status": 200,
+      "title": "About GlobalYieldFx | Our Company & Investment Approach",
+      "description": "Learn about GlobalYieldFx, our investment approach, markets we operate across, and how we create opportunities for our customers.",
+      "saved_as": "website_files\\about.html",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Building access to opportunities across real markets."
+        },
+        {
+          "tag": "h2",
+          "text": "An investment platform built around diversified opportunities."
+        },
+        {
+          "tag": "h2",
+          "text": "The People Behind Our Vision"
+        },
+        {
+          "tag": "h3",
+          "text": "Tye Bousada"
+        },
+        {
+          "tag": "h3",
+          "text": "Geoff MacDonald"
+        },
+        {
+          "tag": "h3",
+          "text": "Frank Mullen"
+        },
+        {
+          "tag": "h2",
+          "text": "How our investment model works."
+        },
+        {
+          "tag": "h3",
+          "text": "Market opportunities"
+        },
+        {
+          "tag": "h3",
+          "text": "Capital deployment"
+        },
+        {
+          "tag": "h3",
+          "text": "Income generation"
+        },
+        {
+          "tag": "h3",
+          "text": "Customer returns"
+        },
+        {
+          "tag": "h2",
+          "text": "Where our investment activities focus."
+        },
+        {
+          "tag": "h3",
+          "text": "Agriculture"
+        },
+        {
+          "tag": "h3",
+          "text": "Gold"
+        },
+        {
+          "tag": "h3",
+          "text": "Stock Market"
+        },
+        {
+          "tag": "h3",
+          "text": "Crypto Assets"
+        },
+        {
+          "tag": "h3",
+          "text": "Short-Term Financing"
+        },
+        {
+          "tag": "h3",
+          "text": "Diversified Exposure"
+        },
+        {
+          "tag": "h2",
+          "text": "A straightforward investment process."
+        },
+        {
+          "tag": "h3",
+          "text": "Create your account"
+        },
+        {
+          "tag": "h3",
+          "text": "Choose an opportunity"
+        },
+        {
+          "tag": "h3",
+          "text": "Fund your investment"
+        },
+        {
+          "tag": "h3",
+          "text": "Monitor your account"
+        },
+        {
+          "tag": "h2",
+          "text": "The principles behind the platform."
+        },
+        {
+          "tag": "h3",
+          "text": "Diversification"
+        },
+        {
+          "tag": "h3",
+          "text": "Accessibility"
+        },
+        {
+          "tag": "h3",
+          "text": "Structure"
+        },
+        {
+          "tag": "h2",
+          "text": "Explore the opportunities available on GlobalYieldFx."
+        },
+        {
+          "tag": "h6",
+          "text": "Company"
+        },
+        {
+          "tag": "h6",
+          "text": "Investments"
+        },
+        {
+          "tag": "h6",
+          "text": "Your Goals. Our Commitment."
+        }
+      ],
+      "links_found": 25,
+      "assets_found": 21
+    },
+    {
+      "url": "https://globalyeildfx.org/crypto-assets",
+      "final_url": "https://globalyeildfx.org/crypto-assets",
+      "status": 200,
+      "title": "Crypto Assets | GlobalYieldFx",
+      "description": "Explore crypto asset investment opportunities with GlobalYieldFx and access digital assets through a structured investment platform.",
+      "saved_as": "website_files\\crypto-assets.html",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Explore Opportunities in Crypto Assets"
+        },
+        {
+          "tag": "h5",
+          "text": "Digital asset exposure"
+        },
+        {
+          "tag": "h2",
+          "text": "Understanding Crypto Assets"
+        },
+        {
+          "tag": "h5",
+          "text": "Global Market"
+        },
+        {
+          "tag": "h5",
+          "text": "Blockchain Technology"
+        },
+        {
+          "tag": "h5",
+          "text": "Market Opportunities"
+        },
+        {
+          "tag": "h2",
+          "text": "A Digital Market With New Possibilities"
+        },
+        {
+          "tag": "h5",
+          "text": "Fast-Moving Market"
+        },
+        {
+          "tag": "h5",
+          "text": "Structured Access"
+        },
+        {
+          "tag": "h5",
+          "text": "Market Participation"
+        },
+        {
+          "tag": "h5",
+          "text": "One Account"
+        },
+        {
+          "tag": "h2",
+          "text": "Getting Started With Crypto Investments"
+        },
+        {
+          "tag": "h5",
+          "text": "Create an Account"
+        },
+        {
+          "tag": "h5",
+          "text": "Choose a Plan"
+        },
+        {
+          "tag": "h5",
+          "text": "Fund Your Account"
+        },
+        {
+          "tag": "h5",
+          "text": "Manage Your Investment"
+        },
+        {
+          "tag": "h2",
+          "text": "Ready to explore crypto asset opportunities?"
+        },
+        {
+          "tag": "h6",
+          "text": "Company"
+        },
+        {
+          "tag": "h6",
+          "text": "Investments"
+        },
+        {
+          "tag": "h6",
+          "text": "Your Goals. Our Commitment."
+        }
+      ],
+      "links_found": 26,
+      "assets_found": 15
+    },
+    {
+      "url": "https://globalyeildfx.org/agriculture",
+      "final_url": "https://globalyeildfx.org/agriculture",
+      "status": 200,
+      "title": "Agriculture Investments | GlobalYieldFx",
+      "description": "Learn how GlobalYieldFx deploys investment funds into agriculture-related activities as part of its diversified investment strategies.",
+      "saved_as": "website_files\\agriculture.html",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "How Agriculture Fits Into Our Investment Strategy"
+        },
+        {
+          "tag": "h2",
+          "text": "Customers invest in plans. The company puts the capital to work."
+        },
+        {
+          "tag": "h5",
+          "text": "Customer Investment"
+        },
+        {
+          "tag": "h5",
+          "text": "Capital Allocation"
+        },
+        {
+          "tag": "h5",
+          "text": "Investment Proceeds"
+        },
+        {
+          "tag": "h3",
+          "text": "How agriculture can generate investment revenue"
+        },
+        {
+          "tag": "h6",
+          "text": "Agricultural Production"
+        },
+        {
+          "tag": "h6",
+          "text": "Commodity Activities"
+        },
+        {
+          "tag": "h6",
+          "text": "Supply & Distribution"
+        },
+        {
+          "tag": "h6",
+          "text": "Market Sales"
+        },
+        {
+          "tag": "h2",
+          "text": "How the agricultural strategy works"
+        },
+        {
+          "tag": "h6",
+          "text": "Investment Plans"
+        },
+        {
+          "tag": "h6",
+          "text": "Capital Deployment"
+        },
+        {
+          "tag": "h6",
+          "text": "Business Activity"
+        },
+        {
+          "tag": "h6",
+          "text": "Revenue & Obligations"
+        },
+        {
+          "tag": "h2",
+          "text": "Choose an investment plan and let the company put your capital to work."
+        },
+        {
+          "tag": "h6",
+          "text": "Company"
+        },
+        {
+          "tag": "h6",
+          "text": "Investments"
+        },
+        {
+          "tag": "h6",
+          "text": "Your Goals. Our Commitment."
+        }
+      ],
+      "links_found": 25,
+      "assets_found": 15
+    },
+    {
+      "url": "https://globalyeildfx.org/oil-and-gas",
+      "final_url": "https://globalyeildfx.org/oil-and-gas",
+      "status": 200,
+      "title": "Oil and Gas Investments | GlobalYieldFx",
+      "description": "Explore how GlobalYieldFx deploys capital across oil and gas opportunities as part of its wider investment strategy.",
+      "saved_as": "website_files\\oil-and-gas.html",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Oil and Gas. A Key Part of Our Investment Strategy."
+        },
+        {
+          "tag": "h2",
+          "text": "An essential sector with activity across the global economy."
+        },
+        {
+          "tag": "h2",
+          "text": "Where energy-sector activity creates commercial opportunities."
+        },
+        {
+          "tag": "h3",
+          "text": "Exploration and Production"
+        },
+        {
+          "tag": "h3",
+          "text": "Storage and Transportation"
+        },
+        {
+          "tag": "h3",
+          "text": "Processing and Refining"
+        },
+        {
+          "tag": "h3",
+          "text": "Supply and Distribution"
+        },
+        {
+          "tag": "h3",
+          "text": "Energy Services"
+        },
+        {
+          "tag": "h3",
+          "text": "Commodity Markets"
+        },
+        {
+          "tag": "h2",
+          "text": "From capital allocation to business income."
+        },
+        {
+          "tag": "h3",
+          "text": "Capital is allocated"
+        },
+        {
+          "tag": "h3",
+          "text": "Commercial activities operate"
+        },
+        {
+          "tag": "h3",
+          "text": "Business income is generated"
+        },
+        {
+          "tag": "h3",
+          "text": "Plan obligations are managed"
+        },
+        {
+          "tag": "h3",
+          "text": "Oil and gas sits alongside our other investment sectors."
+        },
+        {
+          "tag": "h3",
+          "text": "Understand the terms before investing."
+        },
+        {
+          "tag": "h2",
+          "text": "Oil and gas investments, explained."
+        },
+        {
+          "tag": "h2",
+          "text": "Why does GlobalYieldFx include oil and gas?"
+        },
+        {
+          "tag": "h2",
+          "text": "How can oil and gas activity generate income?"
+        },
+        {
+          "tag": "h2",
+          "text": "Does oil and gas activity guarantee investment returns?"
+        },
+        {
+          "tag": "h2",
+          "text": "How do I start using the platform?"
+        },
+        {
+          "tag": "h2",
+          "text": "Discover an investment platform built around multiple sectors."
+        },
+        {
+          "tag": "h6",
+          "text": "Company"
+        },
+        {
+          "tag": "h6",
+          "text": "Investments"
+        },
+        {
+          "tag": "h6",
+          "text": "Your Goals. Our Commitment."
+        }
+      ],
+      "links_found": 28,
+      "assets_found": 16
+    },
+    {
+      "url": "https://globalyeildfx.org/stock-market",
+      "final_url": "https://globalyeildfx.org/stock-market",
+      "status": 200,
+      "title": "Stock Market | GlobalYieldFx",
+      "description": "Explore how GlobalYieldFx deploys investment capital across stock market opportunities and listed companies.",
+      "saved_as": "website_files\\stock-market.html",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Following markets. Deploying capital. Building opportunity."
+        },
+        {
+          "tag": "h2",
+          "text": "A closer look at how stock opportunities can fit into our strategy."
+        },
+        {
+          "tag": "h5",
+          "text": "Market Research"
+        },
+        {
+          "tag": "h5",
+          "text": "Company Exposure"
+        },
+        {
+          "tag": "h5",
+          "text": "Diversification"
+        },
+        {
+          "tag": "h5",
+          "text": "Active Review"
+        },
+        {
+          "tag": "h2",
+          "text": "Built around market data, movement and disciplined allocation."
+        },
+        {
+          "tag": "h2",
+          "text": "Your investment plan comes first. Market deployment happens behind the scenes."
+        },
+        {
+          "tag": "h6",
+          "text": "Choose a plan"
+        },
+        {
+          "tag": "h6",
+          "text": "Invest capital"
+        },
+        {
+          "tag": "h6",
+          "text": "Capital deployment"
+        },
+        {
+          "tag": "h6",
+          "text": "Investment activity"
+        },
+        {
+          "tag": "h5",
+          "text": "Stock markets involve market risk and prices can move in either direction."
+        },
+        {
+          "tag": "h2",
+          "text": "Choose an investment plan and let your capital work across opportunities."
+        },
+        {
+          "tag": "h6",
+          "text": "Company"
+        },
+        {
+          "tag": "h6",
+          "text": "Investments"
+        },
+        {
+          "tag": "h6",
+          "text": "Your Goals. Our Commitment."
+        }
+      ],
+      "links_found": 26,
+      "assets_found": 15
+    },
+    {
+      "url": "https://globalyeildfx.org/login",
+      "final_url": "https://globalyeildfx.org/login",
+      "status": 200,
+      "title": "Login",
+      "description": "Login to your GlobalYieldFx account.",
+      "saved_as": "website_files\\login.html",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Everything you need, in one place."
+        },
+        {
+          "tag": "h1",
+          "text": "Welcome back."
+        }
+      ],
+      "links_found": 2,
+      "assets_found": 13
+    },
+    {
+      "url": "https://globalyeildfx.org/signup",
+      "final_url": "https://globalyeildfx.org/signup",
+      "status": 200,
+      "title": "Create Your Account",
+      "description": "Create a free account with GlobalYieldFx.",
+      "saved_as": "website_files\\signup.html",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Trade Securely. Guaranteed Payouts."
+        },
+        {
+          "tag": "h4",
+          "text": "Create Account"
+        }
+      ],
+      "links_found": 5,
+      "assets_found": 12
+    },
+    {
+      "url": "https://globalyeildfx.org/gold",
+      "final_url": "https://globalyeildfx.org/gold",
+      "status": 200,
+      "title": "Gold Investment | GlobalYieldFx",
+      "description": "Explore gold investment opportunities with GlobalYieldFx. Learn about gold markets, our investment approach and how customers can participate through our platform.",
+      "saved_as": "website_files\\gold.html",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Exploring opportunities in the global gold market."
+        },
+        {
+          "tag": "h2",
+          "text": "A globally recognized asset with a long history."
+        },
+        {
+          "tag": "h3",
+          "text": "Global market"
+        },
+        {
+          "tag": "h3",
+          "text": "Market-driven pricing"
+        },
+        {
+          "tag": "h3",
+          "text": "Diversification"
+        },
+        {
+          "tag": "h2",
+          "text": "How gold fits into our investment activities."
+        },
+        {
+          "tag": "h3",
+          "text": "Market Research"
+        },
+        {
+          "tag": "h3",
+          "text": "Market Opportunities"
+        },
+        {
+          "tag": "h3",
+          "text": "Capital Allocation"
+        },
+        {
+          "tag": "h3",
+          "text": "Account Monitoring"
+        },
+        {
+          "tag": "h2",
+          "text": "Factors that influence gold prices."
+        },
+        {
+          "tag": "h3",
+          "text": "Global Economic Conditions"
+        },
+        {
+          "tag": "h3",
+          "text": "Currency Movements"
+        },
+        {
+          "tag": "h3",
+          "text": "Central Bank Activity"
+        },
+        {
+          "tag": "h3",
+          "text": "Interest Rates"
+        },
+        {
+          "tag": "h3",
+          "text": "Supply and Demand"
+        },
+        {
+          "tag": "h3",
+          "text": "Market Uncertainty"
+        },
+        {
+          "tag": "h2",
+          "text": "How to participate through our platform."
+        },
+        {
+          "tag": "h3",
+          "text": "Create an Account"
+        },
+        {
+          "tag": "h3",
+          "text": "Explore Investment Plans"
+        },
+        {
+          "tag": "h3",
+          "text": "Make Your Investment"
+        },
+        {
+          "tag": "h3",
+          "text": "Monitor Your Activity"
+        },
+        {
+          "tag": "h2",
+          "text": "Gold is a market asset, not a guaranteed return."
+        },
+        {
+          "tag": "h3",
+          "text": "Important investment information"
+        },
+        {
+          "tag": "h2",
+          "text": "Discover gold investment opportunities with GlobalYieldFx."
+        },
+        {
+          "tag": "h6",
+          "text": "Company"
+        },
+        {
+          "tag": "h6",
+          "text": "Investments"
+        },
+        {
+          "tag": "h6",
+          "text": "Your Goals. Our Commitment."
+        }
+      ],
+      "links_found": 26,
+      "assets_found": 16
+    },
+    {
+      "url": "https://globalyeildfx.org/privacy",
+      "final_url": "https://globalyeildfx.org/privacy",
+      "status": 200,
+      "title": "Privacy Policy | GlobalYieldFx",
+      "description": "Read the GlobalYieldFx Privacy Policy and learn how customer information is collected, used, protected and managed.",
+      "saved_as": "website_files\\privacy.html",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Privacy Policy"
+        },
+        {
+          "tag": "h2",
+          "text": "1. Information We Collect"
+        },
+        {
+          "tag": "h3",
+          "text": "Information you provide"
+        },
+        {
+          "tag": "h3",
+          "text": "Information collected automatically"
+        },
+        {
+          "tag": "h2",
+          "text": "2. How We Use Your Information"
+        },
+        {
+          "tag": "h2",
+          "text": "3. Information Sharing"
+        },
+        {
+          "tag": "h3",
+          "text": "Service providers"
+        },
+        {
+          "tag": "h3",
+          "text": "Legal requirements"
+        },
+        {
+          "tag": "h2",
+          "text": "4. Data Security"
+        },
+        {
+          "tag": "h2",
+          "text": "5. Data Retention"
+        },
+        {
+          "tag": "h2",
+          "text": "6. Cookies and Similar Technologies"
+        },
+        {
+          "tag": "h2",
+          "text": "7. Your Privacy Rights"
+        },
+        {
+          "tag": "h2",
+          "text": "8. Third-Party Websites and Services"
+        },
+        {
+          "tag": "h2",
+          "text": "9. Changes to This Privacy Policy"
+        },
+        {
+          "tag": "h2",
+          "text": "10. Contact Us"
+        },
+        {
+          "tag": "h5",
+          "text": "Privacy enquiries"
+        },
+        {
+          "tag": "h6",
+          "text": "Company"
+        },
+        {
+          "tag": "h6",
+          "text": "Investments"
+        },
+        {
+          "tag": "h6",
+          "text": "Your Goals. Our Commitment."
+        }
+      ],
+      "links_found": 30,
+      "assets_found": 15
+    },
+    {
+      "url": "https://globalyeildfx.org/terms",
+      "final_url": "https://globalyeildfx.org/terms",
+      "status": 200,
+      "title": "Terms & Conditions | GlobalYieldFx",
+      "description": "Read the Terms and Conditions governing access to and use of the GlobalYieldFx investment platform.",
+      "saved_as": "website_files\\terms.html",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Terms & Conditions"
+        },
+        {
+          "tag": "h2",
+          "text": "1. Acceptance of Terms"
+        },
+        {
+          "tag": "h2",
+          "text": "2. Our Platform"
+        },
+        {
+          "tag": "h2",
+          "text": "3. Customer Accounts"
+        },
+        {
+          "tag": "h3",
+          "text": "Account information"
+        },
+        {
+          "tag": "h3",
+          "text": "Account security"
+        },
+        {
+          "tag": "h3",
+          "text": "Unauthorised access"
+        },
+        {
+          "tag": "h2",
+          "text": "4. Investment Plans"
+        },
+        {
+          "tag": "h3",
+          "text": "Plan terms"
+        },
+        {
+          "tag": "h3",
+          "text": "No guaranteed market performance"
+        },
+        {
+          "tag": "h2",
+          "text": "5. Deposits & Withdrawals"
+        },
+        {
+          "tag": "h3",
+          "text": "Deposits"
+        },
+        {
+          "tag": "h3",
+          "text": "Withdrawals"
+        },
+        {
+          "tag": "h3",
+          "text": "Transaction accuracy"
+        },
+        {
+          "tag": "h2",
+          "text": "6. Investment Risk"
+        },
+        {
+          "tag": "h5",
+          "text": "Investment values can change"
+        },
+        {
+          "tag": "h2",
+          "text": "7. Customer Conduct"
+        },
+        {
+          "tag": "h2",
+          "text": "8. Suspension & Termination"
+        },
+        {
+          "tag": "h2",
+          "text": "9. Intellectual Property"
+        },
+        {
+          "tag": "h2",
+          "text": "10. Limitation of Liability"
+        },
+        {
+          "tag": "h2",
+          "text": "11. Changes to These Terms"
+        },
+        {
+          "tag": "h2",
+          "text": "12. Contact"
+        },
+        {
+          "tag": "h6",
+          "text": "Company"
+        },
+        {
+          "tag": "h6",
+          "text": "Investments"
+        },
+        {
+          "tag": "h6",
+          "text": "Your Goals. Our Commitment."
+        }
+      ],
+      "links_found": 32,
+      "assets_found": 15
+    },
+    {
+      "url": "https://globalyeildfx.org/recoverAccount",
+      "final_url": "https://globalyeildfx.org/recoverAccount",
+      "status": 200,
+      "title": "Recover Account",
+      "description": "",
+      "saved_as": "website_files\\recoverAccount.html",
+      "headings": [
+        {
+          "tag": "h4",
+          "text": "Account Recovery"
+        }
+      ],
+      "links_found": 1,
+      "assets_found": 8
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://globalyeildfx.org/img/og-image.png",
+      "type": "img",
+      "content_type": "image/png",
+      "bytes": 72858,
+      "saved_as": "website_files\\img\\og-image.png"
+    },
+    {
+      "url": "https://globalyeildfx.org/img/logo.png",
+      "type": "img",
+      "content_type": "image/png",
+      "bytes": 33993,
+      "saved_as": "website_files\\img\\logo.png"
+    },
+    {
+      "url": "https://globalyeildfx.org/img/banner-2.jpg",
+      "type": "img",
+      "content_type": "image/jpeg",
+      "bytes": 78988,
+      "saved_as": "website_files\\img\\banner-2.jpg"
+    },
+    {
+      "url": "https://globalyeildfx.org/img/logo2.png",
+      "type": "img",
+      "content_type": "image/png",
+      "bytes": 34447,
+      "saved_as": "website_files\\img\\logo2.png"
+    },
+    {
+      "url": "https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js",
+      "type": "script",
+      "content_type": "text/javascript",
+      "bytes": 13757,
+      "saved_as": "website_files\\external-embedding\\embed-widget-ticker-tape.js"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js",
+      "type": "script",
+      "content_type": "application/javascript; charset=utf-8",
+      "bytes": 80496,
+      "saved_as": "website_files\\npm\\bootstrap_5.3.8\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "url": "https://unpkg.com/aos@2.3.4/dist/aos.js",
+      "type": "script",
+      "content_type": "text/javascript; charset=utf-8",
+      "bytes": 14690,
+      "saved_as": "website_files\\aos_2.3.4\\dist\\aos.js"
+    },
+    {
+      "url": "https://code.jquery.com/jquery-3.7.1.min.js",
+      "type": "script",
+      "content_type": "application/javascript; charset=utf-8",
+      "bytes": 87533,
+      "saved_as": "website_files\\jquery-3.7.1.min.js"
+    },
+    {
+      "url": "https://globalyeildfx.org/jsfili.js",
+      "type": "script",
+      "content_type": "text/javascript",
+      "bytes": 7721,
+      "saved_as": "website_files\\jsfili.js"
+    },
+    {
+      "url": "https://globalyeildfx.org/img/apple-touch-icon.png",
+      "type": "link",
+      "content_type": "image/png",
+      "bytes": 11728,
+      "saved_as": "website_files\\img\\apple-touch-icon.png"
+    },
+    {
+      "url": "https://globalyeildfx.org/img/favicon-32x32.png",
+      "type": "link",
+      "content_type": "image/png",
+      "bytes": 1588,
+      "saved_as": "website_files\\img\\favicon-32x32.png"
+    },
+    {
+      "url": "https://globalyeildfx.org/img/favicon-16x16.png",
+      "type": "link",
+      "content_type": "image/png",
+      "bytes": 725,
+      "saved_as": "website_files\\img\\favicon-16x16.png"
+    },
+    {
+      "url": "https://globalyeildfx.org/favicon.ico",
+      "type": "link",
+      "content_type": "image/x-icon",
+      "bytes": 15406,
+      "saved_as": "website_files\\favicon.ico"
+    },
+    {
+      "url": "https://globalyeildfx.org/site.webmanifest",
+      "type": "link",
+      "content_type": "application/octet-stream",
+      "bytes": 263,
+      "saved_as": "website_files\\site.webmanifest"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap",
+      "type": "link",
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 816,
+      "saved_as": "website_files\\css2_0edd52a4"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css",
+      "type": "link",
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 232111,
+      "saved_as": "website_files\\npm\\bootstrap_5.3.8\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css",
+      "type": "link",
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 85875,
+      "saved_as": "website_files\\npm\\bootstrap-icons_1.11.3\\font\\bootstrap-icons.min.css"
+    },
+    {
+      "url": "https://unpkg.com/aos@2.3.4/dist/aos.css",
+      "type": "link",
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 26053,
+      "saved_as": "website_files\\aos_2.3.4\\dist\\aos.css"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap",
+      "type": "link",
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 1145,
+      "saved_as": "website_files\\css2_6f51278c"
+    },
+    {
+      "url": "https://globalyeildfx.org/img/services_img03.jpg",
+      "type": "img",
+      "content_type": "image/jpeg",
+      "bytes": 61189,
+      "saved_as": "website_files\\img\\services_img03.jpg"
+    },
+    {
+      "url": "https://globalyeildfx.org/img/certificate.png",
+      "type": "img",
+      "content_type": "image/png",
+      "bytes": 1418458,
+      "saved_as": "website_files\\img\\certificate.png"
+    },
+    {
+      "url": "https://globalyeildfx.org/img/Tye Bousada.jpeg",
+      "type": "img",
+      "content_type": "image/jpeg",
+      "bytes": 16254,
+      "saved_as": "website_files\\img\\Tye_Bousada.jpeg"
+    },
+    {
+      "url": "https://globalyeildfx.org/img/Geoff MacDonald.jpeg",
+      "type": "img",
+      "content_type": "image/jpeg",
+      "bytes": 24724,
+      "saved_as": "website_files\\img\\Geoff_MacDonald.jpeg"
+    },
+    {
+      "url": "https://globalyeildfx.org/img/Frank Mullen.jpeg",
+      "type": "img",
+      "content_type": "image/jpeg",
+      "bytes": 24962,
+      "saved_as": "website_files\\img\\Frank_Mullen.jpeg"
+    },
+    {
+      "url": "https://globalyeildfx.org/img/services_img02.jpg",
+      "type": "img",
+      "content_type": "image/jpeg",
+      "bytes": 46579,
+      "saved_as": "website_files\\img\\services_img02.jpg"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1400&q=85",
+      "type": "img",
+      "content_type": "image/jpeg",
+      "bytes": 284545,
+      "saved_as": "website_files\\photo-1516937941344-00b4e0337589_4141ae64"
+    },
+    {
+      "url": "https://globalyeildfx.org/img5rf4/apple-touch-icon.png",
+      "type": "link",
+      "content_type": "image/png",
+      "bytes": 11728,
+      "saved_as": "website_files\\img5rf4\\apple-touch-icon.png"
+    },
+    {
+      "url": "https://globalyeildfx.org/img5rf4/favicon-32x32.png",
+      "type": "link",
+      "content_type": "image/png",
+      "bytes": 1588,
+      "saved_as": "website_files\\img5rf4\\favicon-32x32.png"
+    },
+    {
+      "url": "https://globalyeildfx.org/img5rf4/favicon-16x16.png",
+      "type": "link",
+      "content_type": "image/png",
+      "bytes": 725,
+      "saved_as": "website_files\\img5rf4\\favicon-16x16.png"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap",
+      "type": "link",
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 1021,
+      "saved_as": "website_files\\css2_c7bce6e7"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1600&q=85",
+      "type": "img",
+      "content_type": "image/jpeg",
+      "bytes": 412776,
+      "saved_as": "website_files\\photo-1610375461246-83df859d849d_ded6d780"
+    },
+    {
+      "url": "https://globalyeildfx.org/img5rf4/site.webmanifest",
+      "type": "link",
+      "content_type": "application/octet-stream",
+      "bytes": 263,
+      "saved_as": "website_files\\img5rf4\\site.webmanifest"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css",
+      "type": "link",
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 232803,
+      "saved_as": "website_files\\npm\\bootstrap_5.3.3\\dist\\css\\bootstrap.min.css"
+    }
+  ],
+  "limitations": [
+    "This is a public frontend snapshot, not a copy of the private web server.",
+    "Backend source code, databases, private APIs, credentials and server configuration are not accessible through normal public browsing.",
+    "Some JavaScript applications assemble content after page load; this requests-based edition may not capture all rendered content.",
+    "Only linked assets explicitly referenced by the inspected HTML are downloaded. CSS-referenced background images and dynamically loaded assets may be missed.",
+    "Page count, individual file size, total download size and asset count are capped to keep the scan manageable."
+  ]
+}

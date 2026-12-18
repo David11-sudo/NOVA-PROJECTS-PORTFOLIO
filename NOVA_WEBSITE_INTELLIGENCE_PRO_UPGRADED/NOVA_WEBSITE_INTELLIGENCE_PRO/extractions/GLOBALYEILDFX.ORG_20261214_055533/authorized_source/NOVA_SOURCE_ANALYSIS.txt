@@ -1,0 +1,37 @@
+NOVA AUTHORIZED SOURCE ANALYSIS
+
+Files saved: 17
+Bytes saved: 521085
+
+BACKEND
+- NOVA_REPORT.json
+- website_files/jquery-3.7.1.min.js
+- website_files/jsfili.js
+- website_files/external-embedding/embed-widget-ticker-tape.js
+
+DATABASE_SCHEMA
+
+
+CONFIGURATION
+
+
+FRONTEND
+- website_files/about.html
+- website_files/agriculture.html
+- website_files/crypto-assets.html
+- website_files/gold.html
+- website_files/index.html
+- website_files/login.html
+- website_files/oil-and-gas.html
+- website_files/privacy.html
+- website_files/recoverAccount.html
+- website_files/signup.html
+- website_files/stock-market.html
+- website_files/terms.html
+- website_files/npm/bootstrap-icons_1.11.3/font/bootstrap-icons.min.css
+
+LIMITATIONS
+- This analyzes only the source files you supplied and are authorized to access.
+- A website URL alone cannot reveal private server-side source code or a private database.
+- Database contents and user records are not extracted. Only supplied schema/migration/model files are retained.
+- Secret files, environment files, private keys, dependency folders and likely database dumps are excluded.

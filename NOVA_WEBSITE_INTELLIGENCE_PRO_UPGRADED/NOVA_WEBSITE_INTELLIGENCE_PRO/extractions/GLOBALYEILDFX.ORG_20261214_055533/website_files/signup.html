@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Create a free account with GlobalYieldFx.">
+
+  <meta property="og:title" content="Signup | GlobalYieldFx">
+  <meta property="og:description" content="Create a free account with GlobalYieldFx.">
+  <meta property="og:url" content="https://globalyeildfx.org/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GlobalYieldFx">
+  <meta property="og:image" content="/img/og-image.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Signup | GlobalYieldFx">
+  <meta name="twitter:description" content="Create a free account with GlobalYieldFx.">
+  <meta name="twitter:image" content="/img/og-image.png">
+
+  <title>Create Your Account</title>
+
+  <link rel="apple-touch-icon" sizes="180x180" href="img5rf4/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="img5rf4/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="img5rf4/favicon-16x16.png">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <style>
+  :root{--brand:#16C784;--brand-secondary:#071B12;--brand-hover:#10A86B;--dark:#000;--body-bg:#050906;--muted:#8A9C91;--soft:rgba(22,199,132,.09);--line:rgba(255,255,255,.1);--white:#0B110D;--white-soft:rgba(255,255,255,.82);--auth-border:rgba(22,199,132,.12);--auth-border-strong:rgba(22,199,132,.2);--auth-ring:rgba(22,199,132,.045);--auth-ring-soft:rgba(22,199,132,.025);--auth-glow:rgba(22,199,132,.12);--auth-panel-start:#050906;--auth-panel-end:#071B12;--auth-overlay:rgba(3,6,4,.82);--bs-body-font-family:"Poppins",Montserrat,sans-serif}
+  html{overflow-x:hidden;scroll-behavior:smooth}
+  body{background:var(--body-bg)!important;color:var(--dark);font-family:"Poppins",Montserrat,sans-serif}
+  .evtr-signup-shell{min-height:100vh;background:var(--body-bg)}
+  .evtr-signup-panel{background:linear-gradient(145deg,var(--auth-panel-start),var(--auth-panel-end))}
+  .evtr-signup-panel::before{content:"";position:absolute;width:520px;height:520px;right:-250px;bottom:-250px;border:1px solid var(--auth-border-strong);border-radius:50%;box-shadow:0 0 0 70px var(--auth-ring),0 0 0 140px var(--auth-ring-soft)}
+  .evtr-signup-panel::after{content:"";position:absolute;width:280px;height:280px;left:-170px;top:12%;border:1px solid var(--auth-border);border-radius:50%}
+  .evtr-brand-mark{width:50px;height:50px;background:var(--white);color:var(--brand);letter-spacing:-.04em}
+  .evtr-signup-form .form-control{min-height:50px;border-color:var(--line);border-radius:.75rem;color:#F1F5F2;background:#080E0A}
+  .evtr-signup-form .form-control::placeholder{color:#75877B}
+  .evtr-signup-form .form-control:focus{border-color:var(--brand);box-shadow:0 0 0 .2rem var(--auth-glow);background:#080E0A;color:#F1F5F2}
+  .evtr-signup-form .btn-primary{min-height:50px;background:var(--brand);border-color:var(--brand);color:#04130B;font-weight:600}
+  .evtr-signup-form .btn-primary:hover,.evtr-signup-form .btn-primary:focus{background:var(--brand-hover);border-color:var(--brand-hover);color:#04130B}
+  .evtr-signup-form a{color:var(--brand)}
+  .evtr-signup-form a:hover{color:var(--brand-hover)}
+  .evtr-feature-dot{width:8px;height:8px;background:var(--brand);box-shadow:0 0 0 5px var(--auth-border)}
+  .evtr-step-number{width:34px;height:34px;background:rgba(22,199,132,.12);border:1px solid var(--auth-border)}
+  #preloader{background-color:#050906;height:100%;width:100%;position:fixed;margin-top:0;top:0;z-index:9999}
+  #preloader .loader .loader-container{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:100px;height:100px;border:3px solid var(--line);border-radius:50%}
+  #preloader .loader .loader-container::before{position:absolute;content:"";display:block;top:50%;left:50%;transform:translate(-50%,-50%);width:100px;height:100px;border-top:3px solid var(--brand);border-radius:50%;animation:loaderspin 1.8s infinite ease-in-out}
+  #preloader .loader .loader-icon{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:80px;text-align:center}
+  #preloader .loader .loader-icon img{width:55px;height:55px;object-fit:contain;margin:0 auto;animation:loaderpulse alternate 900ms infinite}
+  .evtr-spinner-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:var(--auth-overlay);backdrop-filter:blur(4px);display:flex;justify-content:center;align-items:center;z-index:999999}
+  .evtr-spinner-overlay .loader-container{position:relative;width:100px;height:100px;border:3px solid var(--line);border-radius:50%}
+  .evtr-spinner-overlay .loader-container::before{position:absolute;content:"";display:block;top:50%;left:50%;transform:translate(-50%,-50%);width:100px;height:100px;border-top:3px solid var(--brand);border-radius:50%;animation:loaderspin 1.8s infinite ease-in-out}
+  .evtr-spinner-overlay .loader-icon{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:80px;text-align:center}
+  .evtr-spinner-overlay .loader-icon img{width:55px;height:55px;object-fit:contain;margin:0 auto;animation:loaderpulse alternate 900ms infinite}
+  @keyframes loaderspin{0%{transform:translate(-50%,-50%) rotate(0deg)}100%{transform:translate(-50%,-50%) rotate(360deg)}}
+  @keyframes loaderpulse{0%{transform:scale(1)}100%{transform:scale(1.2)}}
+  @media(max-width:991.98px){.evtr-signup-panel{min-height:360px}.evtr-signup-panel::before{width:360px;height:360px;right:-180px;bottom:-180px}.evtr-signup-panel::after{width:220px;height:220px;left:-140px;top:15%}}
+  .ewp-live-support{position:fixed;left:22px;bottom:24px;z-index:9999;display:flex;flex-direction:column;align-items:flex-start;gap:10px;pointer-events:none}
+  .ewp-live-support-icon{pointer-events:auto;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--brand);color:#04130B;font-size:1.15rem;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.3);transition:.2s}
+  .ewp-live-support-icon:hover{background:var(--brand-hover);color:#04130B;transform:translateY(-2px)}
+  .ewp-live-support-box{width:235px;padding:14px;border:1px solid var(--line);border-radius:13px;background:#0B110D;box-shadow:0 10px 30px rgba(0,0,0,.3);opacity:0;visibility:hidden;transform:translateY(12px);pointer-events:none;transition:opacity .35s ease,transform .35s ease,visibility .35s ease}
+  .ewp-live-support-box.show{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto}
+  .ewp-live-support-message{display:flex;flex-direction:column;gap:3px;margin-bottom:11px}
+  .ewp-live-support-message strong{color:#F1F5F2;font-size:.72rem;font-weight:650}
+  .ewp-live-support-message span{color:var(--muted);font-size:.58rem;line-height:1.5}
+  .ewp-live-support-btn{pointer-events:auto;display:flex;align-items:center;justify-content:center;width:100%;height:34px;border-radius:8px;background:var(--brand);color:#04130B;font-size:.58rem;font-weight:600;text-decoration:none;transition:.2s}
+  .ewp-live-support-btn:hover{background:var(--brand-hover);color:#04130B}
+  @media(max-width:575.98px){
+  .ewp-live-support{right:15px;bottom:78px}
+  .ewp-live-support-icon{width:50px;height:50px;font-size:1.05rem}
+  .ewp-live-support-box{width:220px}
+  }
+  .evtr-signup-alert{position:fixed;inset:0;z-index:10000;display:flex;align-items:center;justify-content:center;padding:1.25rem;background:rgba(3,6,4,.65);backdrop-filter:blur(4px);animation:evtrSignupAlertIn .2s ease}
+  .evtr-signup-alert-box{position:relative;width:100%;max-width:410px;background:#0B110D;border:1px solid var(--line);border-radius:16px;padding:1.75rem 1.5rem 1.5rem;text-align:center;box-shadow:0 20px 55px rgba(0,0,0,.35)}
+  .evtr-signup-alert-icon{width:52px;height:52px;margin:0 auto 1rem;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.07);color:#A0ADA5;font-size:1.25rem}
+  .evtr-signup-alert-icon.success{background:rgba(22,199,132,.12);color:#16C784}
+  .evtr-signup-alert-icon.danger{background:rgba(248,113,113,.12);color:#F87171}
+  .evtr-signup-alert-icon.warning{background:rgba(255,200,87,.12);color:#FFC857}
+  .evtr-signup-alert-title{font-size:.82rem;font-weight:600;color:#F1F5F2;margin-bottom:.8rem}
+  .evtr-signup-alert-message{border:1px solid var(--line);border-radius:10px;padding:.8rem .85rem;background:#080E0A;color:#A0ADA5;font-size:.68rem;line-height:1.65;text-align:center;overflow-wrap:anywhere}
+  .evtr-signup-alert-close{position:absolute;top:.75rem;right:.8rem;width:27px;height:27px;border:0;border-radius:50%;background:#17221B;color:#8A9C91;display:flex;align-items:center;justify-content:center;padding:0;font-size:.85rem}
+  .evtr-signup-alert-close:hover{background:#202E25;color:#F1F5F2}
+  .evtr-signup-alert-hide{opacity:0;transform:translateY(8px);transition:.22s ease}
+  @keyframes evtrSignupAlertIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+  @media(max-width:575.98px){.evtr-signup-alert{padding:1rem}.evtr-signup-alert-box{max-width:100%;padding:1.6rem 1rem 1.25rem}.evtr-signup-alert-message{font-size:.66rem}}
+  </style>
+</head>
+
+<body class="bg-light">
+
+  <div id="preloader">
+    <div id="loader" class="loader">
+      <div class="loader-container">
+        <div class="loader-icon">
+          <img src="img/og-image.png" alt="GlobalYieldFx">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main class="d-flex min-vh-100 bg-light evtr-signup-shell">
+    <div class="container-fluid p-0">
+      <div class="row g-0 min-vh-100">
+
+        <div class="col-lg-6">
+          <div class="evtr-signup-panel position-relative overflow-hidden h-100 text-white p-4 p-sm-5 p-xl-5 d-flex flex-column">
+
+            <div class="position-relative z-1 d-flex flex-column h-100">
+
+              <div class="d-flex align-items-center">
+                <img src="img/logo2.png" alt="GlobalYieldFx" style="width:180px;height:auto;object-fit:contain;">
+              </div>
+
+              <div class="my-auto py-5" style="max-width:560px;">
+                <span class="badge rounded-pill text-bg-light text-dark px-3 py-2 mb-4">CREATE YOUR ACCOUNT</span>
+                
+                <h1 class="display-5 fw-semibold lh-sm mb-4">Trade Securely. Guaranteed Payouts.</h1>
+
+                <p class="text-white-50 mb-5" style="font-size:.9rem;line-height:1.7;">
+                  Create your GlobalYieldFx account connect your wallet and start earning money with secured investments.
+                </p>
+                <div class="row g-4">
+                  <div class="col-sm-6">
+                    <div class="d-flex align-items-center gap-3">
+                      <span class="evtr-feature-dot rounded-circle flex-shrink-0"></span>
+                      <div>
+                        <div class="fw-semibold">Simple setup</div>
+                        <small class="text-white-50">Get started in minutes.</small>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-sm-6">
+                    <div class="d-flex align-items-center gap-3">
+                      <span class="evtr-feature-dot rounded-circle flex-shrink-0"></span>
+                      <div>
+                        <div class="fw-semibold">Connect your wallet</div>
+                        <small class="text-white-50">Make withdrwals seamlessly.</small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 bg-white">
+          <div class="h-100 d-flex align-items-center">
+
+            <div class="w-100 p-4 p-sm-5 p-xl-5">
+              <div class="mx-auto evtr-signup-form" style="max-width:560px;">
+
+                <div class="d-flex justify-content-between align-items-start gap-3 mb-4">
+                  <div>
+                    <span class="text-uppercase small fw-semibold" style="color:var(--brand);letter-spacing:.08em;">Get started</span>
+                    <h4 class="fw-bold mb-1 mt-2">Create Account</h4>
+                    <p class="text-muted mb-0 small">Complete your details to open your Evatrust account.</p>
+                  </div>
+
+                  <span class="badge rounded-pill px-3 py-2" style="background:var(--soft);color:var(--brand);">Free</span>
+                </div>
+
+                <form id="signupForm">
+
+                  <input type="hidden" id="timezone" name="timezone">
+                  <input type="hidden" name="currency" id="currency">
+                  <input type="hidden" name="created_at" id="created_at">
+
+                  <div class="mb-3">
+                    <label for="email" class="form-label fw-medium">Email address</label>
+                    <input type="email" class="form-control" id="email" name="email" placeholder="name@example.com" required autocomplete="email">
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="password" class="form-label fw-medium">Password</label>
+                    <input type="password" class="form-control" id="password" name="password" placeholder="Enter password" required autocomplete="new-password">
+                    <div class="form-text">Minimum 6 characters. Use letters & numbers for better security.</div>
+                  </div>
+
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label for="username" class="form-label fw-medium">Full Name</label>
+                      <input type="text" class="form-control" id="username" name="username" required autocomplete="name">
+                    </div>
+
+                    <div class="col-md-6">
+                      <label for="nickname" class="form-label fw-medium">Nickname</label>
+                      <input type="text" class="form-control" id="nickname" name="nickname" required>
+                    </div>
+                  </div>
+
+                  <div class="mb-3 mt-3">
+                    <label class="form-label fw-medium">Trading Currency</label>
+                    <input type="text" class="form-control" value="USD" readonly>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="location" class="form-label fw-medium">Country of Residence</label>
+                    <input type="text" class="form-control" id="location" name="location" placeholder="e.g. Netherlands" required autocomplete="country-name">
+                  </div>
+
+                  <div class="form-check mb-4">
+                    <input class="form-check-input" type="checkbox" id="terms" required>
+                    <label class="form-check-label small" for="terms">
+                      I agree to the <a href="/terms" target="_blank" class="text-decoration-none fw-medium">Terms & Conditions</a>
+                    </label>
+                  </div>
+
+                  <div class="d-grid">
+                    <button type="submit" class="btn btn-primary rounded-3">Create Account</button>
+                  </div>
+
+                  <div class="text-center mt-4">
+                    <small class="text-muted">
+                      Already have an account?
+                      <a href="/login" class="text-decoration-none fw-semibold">Login</a>
+                    </small>
+                  </div>
+
+                </form>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <div id="activityPopup" class="position-fixed top-0 start-0 p-3" style="z-index:1080;display:none;">
+    <div class="card shadow-lg border-0 rounded-4">
+      <div class="card-body d-flex align-items-center gap-3">
+        <div class="text-primary">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M5.85 3.5a.75.75 0 0 0-1.117-1 9.719 9.719 0 0 0-2.348 4.876.75.75 0 0 0 1.479.248A8.219 8.219 0 0 1 5.85 3.5Z"/>
+            <path fill-rule="evenodd" d="M12 2.25A6.75 6.75 0 0 0 5.25 9v.75a8.217 8.217 0 0 1-2.119 5.52.75.75 0 0 0 .298 1.206c1.544.57 3.16.99 4.831 1.243a3.75 3.75 0 1 0 7.48 0 24.583 24.583 0 0 0 4.83-1.244.75.75 0 0 0 .298-1.205 8.217 8.217 0 0 0-2.118-5.52V9A6.75 6.75 0 0 0 12 2.25Z" clip-rule="evenodd"/>
+          </svg>
+        </div>
+        <div class="small fw-semibold" id="popupText">Someone just made a transaction</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ewp-live-support">
+      <div class="ewp-live-support-box">
+          <div class="ewp-live-support-message">
+              <strong>Do you need help?</strong>
+              <span>Create an account to access our support team, or contact us directly on WhatsApp.</span>
+          </div>
+          <div class="d-flex gap-2 flex-wrap">
+              <a href="/signup" class="ewp-live-support-btn">Create my account</a>
+              <a href="https://wa.me/447536636749" target="_blank" rel="noopener" class="ewp-live-support-btn" style="background:#fff!important;color:#555!important;border:1px solid #555!important;">
+                  <i class="bi bi-whatsapp me-1"></i> WhatsApp
+              </a>
+          </div>
+      </div>
+      <a href="#" class="ewp-live-support-icon" aria-label="Live support">
+          <i class="bi bi-chat-dots-fill"></i>
+      </a>
+  </div>
+
+
+  
+
+
+  <script src="jsfili.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <script>
+    function preloader(){
+      $('#preloader').delay(0).fadeOut();
+    }
+
+    $(window).on('load',function(){
+      preloader();
+    });
+  </script>
+
+  <script>
+  (() => {
+      const box = document.querySelector('.ewp-live-support-box');
+      const icon = document.querySelector('.ewp-live-support-icon');
+      if (!box || !icon) return;
+
+      let timer;
+
+      const showBox = () => {
+          box.classList.add('show');
+          clearTimeout(timer);
+          timer = setTimeout(() => box.classList.remove('show'), 7000);
+      };
+
+      const toggleBox = () => {
+          if (box.classList.contains('show')) {
+              box.classList.remove('show');
+              clearTimeout(timer);
+          } else {
+              showBox();
+          }
+      };
+
+      icon.addEventListener('click', e => {
+          e.preventDefault();
+          toggleBox();
+      });
+
+      setTimeout(showBox, 3500);
+      setInterval(showBox, 18000);
+  })();
+  </script>
+
+  <script>
+    (() => {
+      const getCreatedAt = () => {
+        const d = new Date();
+        const p = n => String(n).padStart(2,'0');
+        return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}:${p(d.getSeconds())}`;
+      };
+
+      document.addEventListener('DOMContentLoaded',()=>{
+        const form=document.getElementById('signupForm');
+        if(!form)return;
+
+        const $=id=>document.getElementById(id);
+
+        const safeSet=(el,val)=>{
+          if(el&&typeof val==='string'&&val.length<100){
+            el.value=val;
+            el.dataset.locked='true';
+          }
+        };
+
+        const tzInput=$('timezone');
+        const curInput=$('currency');
+        const createdInput=$('created_at');
+
+        try{
+          const tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'UTC';
+
+          safeSet(tzInput,tz);
+
+          const map={
+            "Africa/Lagos":"USD",
+            "Africa/Accra":"USD",
+            "Africa/Johannesburg":"ZAR",
+            "Europe/London":"USD",
+            "America/New_York":"USD",
+            "Asia/Tokyo":"USD"
+          };
+
+          safeSet(curInput,map[tz]||'USD');
+        }catch{
+          safeSet(tzInput,'UTC');
+          safeSet(curInput,'USD');
+        }
+
+        if(createdInput)safeSet(createdInput,getCreatedAt());
+
+        const curWrap=document.querySelector('#user_selected_currency');
+
+        if(curWrap){
+          const curHidden=$('user_selected_currency_input');
+          const first=curWrap.querySelector('p');
+
+          if(first&&curHidden){
+            first.classList.add('selected');
+            curHidden.value=first.textContent.trim();
+          }
+
+          curWrap.querySelectorAll('p').forEach(p=>{
+            p.addEventListener('click',()=>{
+              curWrap.querySelectorAll('p').forEach(x=>x.classList.remove('selected'));
+              p.classList.add('selected');
+              if(curHidden)curHidden.value=p.textContent.trim();
+            });
+          });
+        }
+
+        const showOverlay=()=>{
+          const o=document.createElement('div');
+
+          o.className='evtr-spinner-overlay';
+
+          o.innerHTML=`
+            <div class="loader-container">
+              <div class="loader-icon">
+                <img src="img/og-image.png" alt="GlobalYieldFx">
+              </div>
+            </div>
+          `;
+
+          document.body.appendChild(o);
+          return o;
+        };
+
+        const showAlert=(msg,type='warning',time=4000)=>{
+          const alert=document.createElement('div');
+
+          alert.className='evtr-signup-alert';
+
+          alert.innerHTML=`
+            <div class="evtr-signup-alert-box">
+              <button type="button" class="evtr-signup-alert-close" aria-label="Close">
+                <i class="bi bi-x"></i>
+              </button>
+              <div class="evtr-signup-alert-icon ${type}">
+                <i class="bi ${type==='success'?'bi-hand-thumbs-up-fill':type==='danger'?'bi-hand-thumbs-down-fill':'bi-exclamation-lg'}"></i>
+              </div>
+              <div class="evtr-signup-alert-title">${type==='success'?'Welcome to GlobalYieldFx':type==='danger'?'Unable to Complete':'Please Note'}</div>
+              <div class="evtr-signup-alert-message"></div>
+            </div>
+          `;
+
+          alert.querySelector('.evtr-signup-alert-message').textContent=msg;
+
+          document.body.appendChild(alert);
+
+          const removeAlert=()=>{
+            if(!alert.isConnected)return;
+            alert.classList.add('evtr-signup-alert-hide');
+            setTimeout(()=>alert.remove(),220);
+          };
+
+          alert.querySelector('.evtr-signup-alert-close').addEventListener('click',removeAlert);
+
+          setTimeout(()=>removeAlert(),time);
+        };
+
+        form.addEventListener('submit',e=>{
+          e.preventDefault();
+
+          const overlay=showOverlay();
+          const fd=new FormData();
+
+          fd.append('email',$('email')?.value.trim()||'');
+          fd.append('password',$('password')?.value.trim()||'');
+          fd.append('username',$('username')?.value.trim()||'');
+          fd.append('nickname',$('nickname')?.value.trim()||'');
+          fd.append('location',$('location')?.value.trim()||'');
+          fd.append('user_selected_currency',$('user_selected_currency_input')?.value||'');
+          fd.append('currency',$('currency')?.value||'USD');
+          fd.append('timezone',$('timezone')?.value||'UTC');
+          fd.append('created_at',$('created_at')?.value||'');
+
+          fetch('signup-handler',{
+            method:'POST',
+            body:fd,
+            headers:{'X-Requested-With':'XMLHttpRequest'}
+          })
+          .then(r=>r.json())
+          .then(d=>{
+            overlay.remove();
+
+            showAlert(d.message,d.status==='success'?'success':'warning');
+
+            if(d.status==='success'){
+              form.reset();
+
+              if(d.redirect){
+                setTimeout(()=>window.location.href=d.redirect,1000);
+              }
+            }
+          })
+          .catch(()=>{
+            overlay.remove();
+            showAlert('Something went wrong. Please try again.','danger');
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

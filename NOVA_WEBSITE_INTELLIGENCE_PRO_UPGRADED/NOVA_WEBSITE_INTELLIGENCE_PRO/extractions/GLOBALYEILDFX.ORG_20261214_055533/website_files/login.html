@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Login to your GlobalYieldFx account.">
+
+  <meta property="og:title" content="Login | GlobalYieldFx">
+  <meta property="og:description" content="Login to your GlobalYieldFx account.">
+  <meta property="og:url" content="https://globalyeildfx.org/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GlobalYieldFx">
+  <meta property="og:image" content="/img/og-image.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Login | GlobalYieldFx">
+  <meta name="twitter:description" content="Login to your GlobalYieldFx account.">
+  <meta name="twitter:image" content="/img/og-image.png">
+
+  <title>Login</title>
+
+  <link rel="apple-touch-icon" sizes="180x180" href="img5rf4/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="img5rf4/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="img5rf4/favicon-16x16.png">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <style>
+  :root{--brand:#16C784;--brand-secondary:#071B12;--brand-hover:#10A86B;--dark:#000;--body-bg:#050906;--muted:#8A9C91;--soft:rgba(22,199,132,.09);--line:rgba(255,255,255,.1);--white:#0B110D;--auth-border:rgba(255,255,255,.12);--auth-glow:rgba(22,199,132,.12);--auth-overlay:rgba(3,6,4,.82);--bs-body-font-family:"Poppins",Montserrat,sans-serif}
+  html{overflow-x:hidden;scroll-behavior:smooth}
+  body{background:var(--body-bg)!important;color:var(--dark);font-family:"Poppins",Montserrat,sans-serif}
+  .evtr-login-shell{min-height:100vh;background:var(--body-bg)}
+  .evtr-login-panel{background:linear-gradient(145deg,#050906,#071B12)}
+  .evtr-login-panel::before{content:"";position:absolute;width:520px;height:520px;right:-250px;bottom:-250px;border:1px solid rgba(22,199,132,.2);border-radius:50%;box-shadow:0 0 0 70px rgba(22,199,132,.045),0 0 0 140px rgba(22,199,132,.025)}
+  .evtr-login-panel::after{content:"";position:absolute;width:280px;height:280px;left:-170px;top:12%;border:1px solid rgba(22,199,132,.12);border-radius:50%}
+  .evtr-brand-mark{width:50px;height:50px;background:#0B110D;color:var(--brand);letter-spacing:-.04em}
+  .evtr-login-form{width:100%}
+  .evtr-login-form .form-label{font-size:.78rem;font-weight:600;color:#DCE8E0;margin-bottom:.55rem}
+  .evtr-login-form .form-control{min-height:52px;border:1px solid var(--line);border-radius:11px;color:#F1F5F2;background:#080E0A;font-size:.88rem;padding:.8rem .95rem}
+  .evtr-login-form .form-control::placeholder{color:#75877B}
+  .evtr-login-form .form-control:focus{border-color:var(--brand);box-shadow:0 0 0 .2rem var(--auth-glow);background:#080E0A;color:#F1F5F2}
+  .evtr-login-form .btn-primary{min-height:52px;background:var(--brand);border-color:var(--brand);color:#04130B;font-weight:600;border-radius:11px}
+  .evtr-login-form .btn-primary:hover,.evtr-login-form .btn-primary:focus{background:var(--brand-hover);border-color:var(--brand-hover);color:#04130B}
+  .evtr-login-form a{color:var(--brand)}
+  .evtr-login-form a:hover{color:var(--brand-hover)}
+  .evtr-feature-dot{width:8px;height:8px;background:var(--brand);box-shadow:0 0 0 5px var(--auth-border)}
+  .evtr-login-brand{width:190px;height:auto;object-fit:contain}
+  .evtr-login-workspace{min-height:100vh;position:relative;background:#080E0A}
+  .evtr-login-workspace::before{content:"";position:absolute;width:360px;height:360px;left:-190px;top:50%;transform:translateY(-50%);background:var(--soft);border-radius:50%;opacity:.75}
+  .evtr-login-content{position:relative;z-index:1;width:100%;max-width:560px;padding:3rem}
+  .evtr-login-intro h1{font-size:2.15rem;letter-spacing:-.04em;color:#F1F5F2;margin:0}
+  .evtr-login-intro p{font-size:.85rem;line-height:1.7;color:var(--muted);margin:0}
+  .evtr-login-divider{height:1px;background:var(--line);margin:2rem 0}
+  .evtr-login-meta{font-size:.76rem;color:var(--muted)}
+  #preloader{background-color:#050906;height:100%;width:100%;position:fixed;margin-top:0;top:0;z-index:9999}
+  #preloader .loader .loader-container{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:100px;height:100px;border:3px solid var(--line);border-radius:50%}
+  #preloader .loader .loader-container::before{position:absolute;content:"";display:block;top:50%;left:50%;transform:translate(-50%,-50%);width:100px;height:100px;border-top:3px solid var(--brand);border-radius:50%;animation:loaderspin 1.8s infinite ease-in-out}
+  #preloader .loader .loader-icon{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:80px;text-align:center}
+  #preloader .loader .loader-icon img{width:55px;height:55px;object-fit:contain;margin:0 auto;animation:loaderpulse alternate 900ms infinite}
+  .evtr-spinner-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:var(--auth-overlay);backdrop-filter:blur(4px);display:flex;justify-content:center;align-items:center;z-index:999999}
+  .evtr-spinner-overlay .loader-container{position:relative;width:100px;height:100px;border:3px solid var(--line);border-radius:50%}
+  .evtr-spinner-overlay .loader-container::before{position:absolute;content:"";display:block;top:50%;left:50%;transform:translate(-50%,-50%);width:100px;height:100px;border-top:3px solid var(--brand);border-radius:50%;animation:loaderspin 1.8s infinite ease-in-out}
+  .evtr-spinner-overlay .loader-icon{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:80px;text-align:center}
+  .evtr-spinner-overlay .loader-icon img{width:55px;height:55px;object-fit:contain;margin:0 auto;animation:loaderpulse alternate 900ms infinite}
+  @keyframes loaderspin{0%{transform:translate(-50%,-50%) rotate(0deg)}100%{transform:translate(-50%,-50%) rotate(360deg)}}
+  @keyframes loaderpulse{0%{transform:scale(1)}100%{transform:scale(1.2)}}
+  @media(min-width:992px){
+  .evtr-login-shell{padding:1.5rem}
+  .evtr-login-panel{border-radius:24px}
+  .evtr-login-workspace{border-radius:24px;overflow:hidden}
+  .evtr-login-content{margin-left:auto;margin-right:8vw}
+  }
+  @media(max-width:991.98px){
+  .evtr-login-shell{background:#080E0A}
+  .evtr-login-panel{display:none!important}
+  .evtr-login-workspace{min-height:100vh;background:#080E0A}
+  .evtr-login-workspace::before{display:none}
+  .evtr-login-content{max-width:480px;margin:0 auto;padding:2.5rem 1.5rem 2rem}
+  .evtr-login-brand{display:block;width:165px;margin:0 auto 2.5rem}
+  .evtr-login-intro{text-align:center}
+  .evtr-login-intro h1{font-size:1.65rem}
+  .evtr-login-intro p{font-size:.78rem;margin-top:.55rem}
+  .evtr-login-divider{margin:1.75rem 0}
+  }
+  @media(max-width:575.98px){
+  .evtr-login-content{padding:2rem 1.25rem 1.5rem}
+  .evtr-login-brand{width:150px;margin-bottom:2.25rem}
+  .evtr-login-intro h1{font-size:1.5rem}
+  .evtr-login-divider{margin:1.5rem 0}
+  .evtr-login-form .form-control,.evtr-login-form .btn-primary{min-height:50px;font-size:1rem}
+  }
+  .evtr-login-alert{position:fixed;inset:0;z-index:10000;display:flex;align-items:center;justify-content:center;padding:1.25rem;background:rgba(3,6,4,.65);backdrop-filter:blur(4px);animation:evtrLoginAlertIn .2s ease}
+  .evtr-login-alert-box{position:relative;width:100%;max-width:410px;background:#0B110D;border:1px solid var(--line);border-radius:16px;padding:1.75rem 1.5rem 1.5rem;text-align:center;box-shadow:0 20px 55px rgba(0,0,0,.35)}
+  .evtr-login-alert-icon{width:52px;height:52px;margin:0 auto 1rem;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.07);color:#A0ADA5;font-size:1.25rem}
+  .evtr-login-alert-icon.success{background:rgba(22,199,132,.12);color:#16C784}
+  .evtr-login-alert-icon.danger{background:rgba(248,113,113,.12);color:#F87171}
+  .evtr-login-alert-icon.warning{background:rgba(255,200,87,.12);color:#FFC857}
+  .evtr-login-alert-title{font-size:.82rem;font-weight:600;color:#F1F5F2;margin-bottom:.8rem}
+  .evtr-login-alert-message{border:1px solid var(--line);border-radius:10px;padding:.8rem .85rem;background:#080E0A;color:#A0ADA5;font-size:.68rem;line-height:1.65;text-align:center;overflow-wrap:anywhere}
+  .evtr-login-alert-close{position:absolute;top:.75rem;right:.8rem;width:27px;height:27px;border:0;border-radius:50%;background:#17221B;color:#8A9C91;display:flex;align-items:center;justify-content:center;padding:0;font-size:.85rem}
+  .evtr-login-alert-close:hover{background:#202E25;color:#F1F5F2}
+  .evtr-login-alert-hide{opacity:0;transform:translateY(8px);transition:.22s ease}
+  @keyframes evtrLoginAlertIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+  @media(max-width:575.98px){.evtr-login-alert{padding:1rem}.evtr-login-alert-box{max-width:100%;padding:1.6rem 1rem 1.25rem}.evtr-login-alert-message{font-size:.66rem}}
+
+
+  
+  /* Activity Notification Popup */
+  #activityPopup{padding:1rem!important;max-width:100%;width:370px;z-index:1080!important;animation:evtrActivityIn .35s ease both;}
+  #activityPopup .card{background:rgba(11,17,13,.96);border:1px solid rgba(22,199,132,.2)!important;border-radius:16px!important;box-shadow:0 14px 40px rgba(0,0,0,.4),0 0 24px rgba(22,199,132,.05)!important;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);overflow:hidden;}
+  #activityPopup .card-body{padding:16px 18px;gap:13px!important;color:#F1F5F2;}
+  #activityPopup .card-body>div:first-child{width:42px;height:42px;min-width:42px;display:flex;align-items:center;justify-content:center;border-radius:13px;background:rgba(22,199,132,.1);border:1px solid rgba(22,199,132,.16);color:#16C784!important;}
+  #activityPopup .card-body>div:first-child svg{width:22px;height:22px;}
+  #activityPopup #popupText{font-family:"Poppins",sans-serif;font-size:.76rem;font-weight:500!important;line-height:1.65;color:#DCE8E0;overflow-wrap:anywhere;}
+  #activityPopup #popupText strong{color:#16C784;font-weight:600;}
+  @keyframes evtrActivityIn{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}
+  @media(max-width:575.98px){#activityPopup{width:calc(100% - 16px);max-width:370px;padding:0!important;top:12px!important;left:8px!important;}#activityPopup .card-body{padding:14px;gap:11px!important;}#activityPopup #popupText{font-size:.72rem;}}
+
+  </style>
+
+</head>
+
+<body class="bg-light">
+
+  <div id="preloader">
+    <div id="loader" class="loader">
+      <div class="loader-container">
+        <div class="loader-icon">
+          <img src="img/og-image.png" alt="GlobalYieldFx">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main class="d-flex min-vh-100 evtr-login-shell">
+    <div class="container-fluid p-0">
+      <div class="row g-0 min-vh-100">
+
+        <div class="col-lg-4 d-none d-lg-block">
+          <div class="evtr-login-panel position-relative overflow-hidden h-100 text-white p-5 d-flex flex-column">
+
+            <div class="position-relative z-1 d-flex flex-column h-100">
+              <div>
+                <img src="img/og-image.png" alt="GlobalYieldFx" class="evtr-login-brand">
+              </div>
+
+              <div class="mt-auto mb-auto" style="max-width:430px;">
+                <span class="badge rounded-pill text-bg-light text-dark px-3 py-2 mb-4">CUSTOMER PORTAL</span>
+                <h2 class="display-5 fw-semibold lh-sm mb-3">Everything you need, in one place.</h2>
+                <p class="text-white-50 mb-0" style="font-size:.88rem;line-height:1.8;">
+                  Access your account, manage your investments and keep track of your activity.
+                </p>
+              </div>
+
+              <div class="pt-4">
+                <small class="text-white-50">GlobalYieldFx</small>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="col-lg-8">
+          <div class="evtr-login-workspace h-100 d-flex align-items-center">
+
+            <div class="evtr-login-content">
+
+              <div class="d-lg-none">
+                <img src="img/og-image.png" alt="GlobalYieldFx" class="evtr-login-brand">
+              </div>
+
+              <div class="evtr-login-intro mb-4">
+                <h1 class="fw-semibold mt-2">Welcome back.</h1>
+                <p class="mt-2">Login to continue to your account.</p>
+              </div>
+
+              <div class="evtr-login-divider"></div>
+
+              <div class="evtr-login-form">
+
+                <form id="loginForm">
+
+                  <div id="loginMessage"></div>
+
+                  <div class="mb-4">
+                    <label for="login-email" class="form-label">Email address</label>
+                    <input type="email" class="form-control" id="login-email" name="email" placeholder="name@example.com" required autocomplete="email">
+                  </div>
+
+                  <div class="mb-2">
+                    <label for="login-password" class="form-label">Password</label>
+                    <input type="password" class="form-control" id="login-password" name="password" placeholder="Enter your password" required autocomplete="current-password">
+                  </div>
+
+                  <div class="text-end mb-4">
+                    <small>
+                      <a href="/recoverAccount" class="text-decoration-none">Forgot password?</a>
+                    </small>
+                  </div>
+
+                  <div class="d-grid">
+                    <button type="submit" class="btn btn-primary">Login</button>
+                  </div>
+
+                  <div class="text-center mt-4">
+                    <small class="text-white">
+                      Don’t have an account?
+                      <a href="/signup" class="text-decoration-none fw-semibold">Sign up</a>
+                    </small>
+                  </div>
+                </form>
+
+              </div>
+
+              <div class="text-center text-lg-start mt-5">
+               <span class="evtr-login-meta">© 2026 GlobalYieldFx</span>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <div id="activityPopup" class="position-fixed top-0 start-0 p-3" style="z-index:1080;display:none;">
+    <div class="card shadow-lg border-0 rounded-4">
+      <div class="card-body d-flex align-items-center gap-3">
+        <div class="text-primary">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M5.85 3.5a.75.75 0 0 0-1.117-1 9.719 9.719 0 0 0-2.348 4.876.75.75 0 0 0 1.479.248A8.219 8.219 0 0 1 5.85 3.5Z"/>
+            <path fill-rule="evenodd" d="M12 2.25A6.75 6.75 0 0 0 5.25 9v.75a8.217 8.217 0 0 1-2.119 5.52.75.75 0 0 0 .298 1.206c1.544.57 3.16.99 4.831 1.243a3.75 3.75 0 1 0 7.48 0 24.583 24.583 0 0 0 4.83-1.244.75.75 0 0 0 .298-1.205 8.217 8.217 0 0 0-2.118-5.52V9A6.75 6.75 0 0 0 12 2.25Z" clip-rule="evenodd"/>
+          </svg>
+        </div>
+        <div class="small fw-semibold" id="popupText">Someone just made a transaction</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="jsfili.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <script>
+    function preloader(){
+      $('#preloader').delay(0).fadeOut();
+    }
+
+    $(window).on('load',function(){
+      preloader();
+    });
+  </script>
+
+<script>
+(() => {
+ document.addEventListener('DOMContentLoaded', () => {
+   const form = document.getElementById('loginForm');
+   if (!form) return;
+
+   const showOverlay = () => {
+     const o = document.createElement('div');
+     o.className = 'evtr-spinner-overlay';
+     o.innerHTML = `
+       <div class="loader-container">
+         <div class="loader-icon">
+           <img src="img/og-image.png" alt="GlobalYieldFx">
+         </div>
+       </div>`;
+     document.body.appendChild(o);
+     return o;
+   };
+
+   const showAlert = (msg, type = 'warning', time = 4000) => {
+     const alert = document.createElement('div');
+     alert.className = 'evtr-login-alert';
+     alert.innerHTML = `
+       <div class="evtr-login-alert-box">
+         <button type="button" class="evtr-login-alert-close" aria-label="Close">
+           <i class="bi bi-x"></i>
+         </button>
+         <div class="evtr-login-alert-icon ${type}">
+           <i class="bi ${type === 'success' ? 'bi-hand-thumbs-up-fill' : type === 'danger' ? 'bi-hand-thumbs-down-fill' : 'bi-exclamation-lg'}"></i>
+         </div>
+         <div class="evtr-login-alert-title">${type === 'success' ? 'Success' : type === 'danger' ? 'Unable to Complete' : 'Please Note'}</div>
+         <div class="evtr-login-alert-message"></div>
+       </div>`;
+
+     alert.querySelector('.evtr-login-alert-message').textContent = msg;
+     document.body.appendChild(alert);
+
+     const removeAlert = () => {
+       if (!alert.isConnected) return;
+       alert.classList.add('evtr-login-alert-hide');
+       setTimeout(() => alert.remove(), 220);
+     };
+
+     alert.querySelector('.evtr-login-alert-close').addEventListener('click', removeAlert);
+     setTimeout(removeAlert, time);
+   };
+
+   const emailField = document.getElementById('login-email');
+   const passwordField = document.getElementById('login-password');
+   const submitButton = form.querySelector('button[type="submit"]');
+
+   form.addEventListener('submit', async e => {
+     e.preventDefault();
+
+     const overlay = showOverlay();
+     const fd = new FormData();
+
+     fd.append('action', 'login');
+     fd.append('email', emailField.value.trim());
+     fd.append('password', passwordField.value);
+
+     submitButton.disabled = true;
+
+     try {
+       const response = await fetch('login-handler', {
+         method: 'POST',
+         body: fd,
+         headers: { 'X-Requested-With': 'XMLHttpRequest' }
+       });
+
+       const data = await response.json();
+
+       if (data.status === 'success' && data.redirect) {
+         showAlert(data.message, 'success');
+         setTimeout(() => {
+           window.location.href = data.redirect;
+         }, 700);
+         return;
+       }
+
+       showAlert(data.message || 'Unable to complete your request.', 'warning');
+     } catch {
+       showAlert('Something went wrong. Please try again.', 'danger');
+     } finally {
+       overlay.remove();
+       if (submitButton.isConnected) submitButton.disabled = false;
+     }
+   });
+ });
+})();
+</script>
+
+</body>
+</html>

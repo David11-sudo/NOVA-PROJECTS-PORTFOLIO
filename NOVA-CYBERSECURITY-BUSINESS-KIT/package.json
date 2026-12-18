@@ -1,0 +1,13 @@
+{
+  "name": "nova-business-security-assessment",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "dev:cloudflare": "npx wrangler dev",
+    "deploy:cloudflare": "npx wrangler deploy"
+  },
+  "engines": { "node": ">=20" }
+}

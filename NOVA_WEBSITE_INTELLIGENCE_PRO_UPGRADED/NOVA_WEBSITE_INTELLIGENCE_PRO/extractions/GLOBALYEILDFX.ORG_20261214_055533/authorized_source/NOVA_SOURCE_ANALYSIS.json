@@ -1,0 +1,229 @@
+{
+  "created_at": "2026-12-14T04:58:53.364848+00:00",
+  "source": "User-supplied authorized source archive",
+  "files_saved": 17,
+  "bytes_saved": 521085,
+  "categories": {
+    "backend": [
+      "NOVA_REPORT.json",
+      "website_files/jquery-3.7.1.min.js",
+      "website_files/jsfili.js",
+      "website_files/external-embedding/embed-widget-ticker-tape.js"
+    ],
+    "database_schema": [],
+    "configuration": [],
+    "frontend": [
+      "website_files/about.html",
+      "website_files/agriculture.html",
+      "website_files/crypto-assets.html",
+      "website_files/gold.html",
+      "website_files/index.html",
+      "website_files/login.html",
+      "website_files/oil-and-gas.html",
+      "website_files/privacy.html",
+      "website_files/recoverAccount.html",
+      "website_files/signup.html",
+      "website_files/stock-market.html",
+      "website_files/terms.html",
+      "website_files/npm/bootstrap-icons_1.11.3/font/bootstrap-icons.min.css"
+    ]
+  },
+  "saved_files": [
+    {
+      "file": "NOVA_REPORT.json",
+      "bytes": 39542
+    },
+    {
+      "file": "website_files/about.html",
+      "bytes": 34457
+    },
+    {
+      "file": "website_files/agriculture.html",
+      "bytes": 26495
+    },
+    {
+      "file": "website_files/crypto-assets.html",
+      "bytes": 25564
+    },
+    {
+      "file": "website_files/gold.html",
+      "bytes": 29224
+    },
+    {
+      "file": "website_files/index.html",
+      "bytes": 7051
+    },
+    {
+      "file": "website_files/jquery-3.7.1.min.js",
+      "bytes": 87533
+    },
+    {
+      "file": "website_files/jsfili.js",
+      "bytes": 7721
+    },
+    {
+      "file": "website_files/login.html",
+      "bytes": 19201
+    },
+    {
+      "file": "website_files/oil-and-gas.html",
+      "bytes": 31297
+    },
+    {
+      "file": "website_files/privacy.html",
+      "bytes": 21553
+    },
+    {
+      "file": "website_files/recoverAccount.html",
+      "bytes": 6737
+    },
+    {
+      "file": "website_files/signup.html",
+      "bytes": 24803
+    },
+    {
+      "file": "website_files/stock-market.html",
+      "bytes": 37396
+    },
+    {
+      "file": "website_files/terms.html",
+      "bytes": 22879
+    },
+    {
+      "file": "website_files/external-embedding/embed-widget-ticker-tape.js",
+      "bytes": 13757
+    },
+    {
+      "file": "website_files/npm/bootstrap-icons_1.11.3/font/bootstrap-icons.min.css",
+      "bytes": 85875
+    }
+  ],
+  "excluded_files": [
+    {
+      "file": "NOVA_REPORT.txt",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/css2_0edd52a4",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/css2_6f51278c",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/css2_c7bce6e7",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/favicon.ico",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/photo-1516937941344-00b4e0337589_4141ae64",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/photo-1610375461246-83df859d849d_ded6d780",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/site.webmanifest",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/aos_2.3.4/dist/aos.css",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/aos_2.3.4/dist/aos.js",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/img/apple-touch-icon.png",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/img/banner-2.jpg",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/img/certificate.png",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/img/favicon-16x16.png",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/img/favicon-32x32.png",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/img/Frank_Mullen.jpeg",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/img/Geoff_MacDonald.jpeg",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/img/logo.png",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/img/logo2.png",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/img/og-image.png",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/img/services_img02.jpg",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/img/services_img03.jpg",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/img/Tye_Bousada.jpeg",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/img5rf4/apple-touch-icon.png",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/img5rf4/favicon-16x16.png",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/img5rf4/favicon-32x32.png",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/img5rf4/site.webmanifest",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/npm/bootstrap_5.3.3/dist/css/bootstrap.min.css",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/npm/bootstrap_5.3.8/dist/css/bootstrap.min.css",
+      "reason": "excluded path, extension or possible secret"
+    },
+    {
+      "file": "website_files/npm/bootstrap_5.3.8/dist/js/bootstrap.bundle.min.js",
+      "reason": "excluded path, extension or possible secret"
+    }
+  ],
+  "limitations": [
+    "This analyzes only the source files you supplied and are authorized to access.",
+    "A website URL alone cannot reveal private server-side source code or a private database.",
+    "Database contents and user records are not extracted. Only supplied schema/migration/model files are retained.",
+    "Secret files, environment files, private keys, dependency folders and likely database dumps are excluded."
+  ]
+}

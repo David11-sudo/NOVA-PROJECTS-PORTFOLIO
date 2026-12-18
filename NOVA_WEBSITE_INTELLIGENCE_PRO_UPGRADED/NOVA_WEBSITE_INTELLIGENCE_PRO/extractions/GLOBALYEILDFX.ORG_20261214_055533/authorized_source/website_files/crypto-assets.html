@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crypto Assets | GlobalYieldFx</title>
+  <meta name="title" content="Crypto Assets | GlobalYieldFx">
+  <meta name="description" content="Explore crypto asset investment opportunities with GlobalYieldFx and access digital assets through a structured investment platform.">
+  <meta name="image" content="/img/og-image.png">
+  <meta property="og:title" content="Crypto Assets | GlobalYieldFx">
+  <meta property="og:description" content="Explore crypto asset investment opportunities with GlobalYieldFx and access digital assets through a structured investment platform.">
+  <meta property="og:url" content="https://globalyeildfx.org/crypto-assets">
+  <meta property="og:image" content="https://globalyeildfx.org/img/og-image.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Crypto Assets | GlobalYieldFx">
+  <meta name="twitter:description" content="Explore crypto asset investment opportunities with GlobalYieldFx and access digital assets through a structured investment platform.">
+  <meta name="twitter:image" content="https://globalyeildfx.org/img/og-image.png">
+  <link rel="canonical" href="https://globalyeildfx.org/crypto-assets">
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="manifest" href="/site.webmanifest">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <style>
+  html{overflow-x:hidden;scroll-behavior:smooth}
+  :root{--brand:#16C784;--brand-hover:#10A86B;--brand-secondary:#071B12;--brand-radius:15px;--dark:#000;--nav-text:#000;--body-bg:#050906;--muted:#8A9C91;--soft:rgba(22,199,132,.09);--line:rgba(255,255,255,.1);--footer-text:#8A9C91;--white:#0B110D;--white-soft:rgba(255,255,255,.82);--hero-dark:#050906;--hero-dark-soft:#071B12;--hero-line:rgba(22,199,132,.2);--hero-ring:rgba(22,199,132,.045);--hero-glow:rgba(22,199,132,.1);--card-shadow:rgba(0,0,0,.25);--dark-soft:#17221B;--dark-muted:#A0ADA5;--success:#16C784;--success-soft:rgba(22,199,132,.12);--gold:#FFC857;--gold-soft:rgba(255,200,87,.12);--blue:#60A5FA;--blue-soft:rgba(96,165,250,.12);--purple:#A78BFA;--purple-soft:rgba(167,139,250,.12);--bs-body-font-family:"Poppins",Montserrat,sans-serif}
+  body{background:var(--body-bg);overflow-x:hidden;color:var(--dark);font-family:var(--bs-body-font-family)}
+  .brand-color{color:var(--brand)}
+  .btn-brand{background:var(--brand);border-color:var(--brand);color:#04130B;border-radius:var(--brand-radius)}
+  .btn-light{border-radius:var(--brand-radius);background: #17221B;border-color:rgba(255,255,255,.12);color:#fff;}
+  .btn-brand,.btn-light{padding:.55rem 1.15rem;font-size:.82rem}
+  .btn-brand:hover{background:var(--brand-hover);border-color:var(--brand-hover);color:#04130B}
+  .btn-light:hover{background:#202E25;border-color:rgba(22,199,132,.3);color:var(--dark)}
+  .nav-link{color:var(--nav-text)!important}
+  .nav-link:hover,.nav-link.active{color:var(--brand)!important}
+  .navbar-nav .nav-link{font-size:.82rem!important}
+  .footer{background:#030604;color:var(--footer-text)}
+  .shell-page{padding-top:74px}
+
+  .crypto-hero{background:linear-gradient(135deg,var(--hero-dark) 0%,var(--hero-dark-soft) 100%);color:#F1F5F2;position:relative;overflow:hidden;padding:6rem 0}
+  .crypto-hero::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:var(--hero-ring);top:-220px;right:-100px}
+  .crypto-hero::after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:var(--hero-glow);bottom:-180px;left:-100px}
+  .crypto-hero-content{position:relative;z-index:1}
+  .crypto-badge{display:inline-flex;align-items:center;gap:.45rem;background:rgba(22,199,132,.09);border:1px solid var(--hero-line);border-radius:50px;padding:.4rem .8rem;color:var(--brand);font-size:.72rem;font-weight:600}
+  .crypto-title{font-size:clamp(2.1rem,4.5vw,3.6rem);line-height:1.1;letter-spacing:-.035em;color:#F1F5F2}
+  .crypto-text{max-width:650px;color:var(--muted);font-size:.94rem;line-height:1.8}
+  .crypto-hero-card{background:rgba(255,255,255,.04);color:#F1F5F2;border:1px solid var(--hero-line);border-radius:var(--brand-radius);padding:1.5rem;backdrop-filter:blur(12px)}
+  .crypto-hero-card h1,.crypto-hero-card h2,.crypto-hero-card h3,.crypto-hero-card h4,.crypto-hero-card h5,.crypto-hero-card h6{color:#F1F5F2}
+  .crypto-hero-icon{width:52px;height:52px;border-radius:14px;background:var(--brand);color:#04130B;display:flex;align-items:center;justify-content:center;font-size:1.5rem}
+  .section-title{font-size:clamp(1.65rem,3vw,2.3rem);letter-spacing:-.025em;color:var(--dark)}
+  .section-text{color:#fff;font-size:.9rem;line-height:1.8}
+  .crypto-card{background:#0B110D;color:#F1F5F2;border:1px solid var(--line);border-radius:var(--brand-radius);padding:1.5rem;height:100%;box-shadow:0 10px 30px var(--card-shadow)}
+  .crypto-card h1,.crypto-card h2,.crypto-card h3,.crypto-card h4,.crypto-card h5,.crypto-card h6{color:#F1F5F2}
+  .crypto-card-icon{width:48px;height:48px;border-radius:13px;background:var(--soft);color:var(--brand);display:flex;align-items:center;justify-content:center;font-size:1.3rem}
+  .crypto-card h5{font-size:1rem}
+  .crypto-card p{font-size:.82rem;line-height:1.75;color:var(--muted)}
+  .crypto-step{position:relative;padding-left:4rem}
+  .crypto-step-number{position:absolute;left:0;top:0;width:40px;height:40px;border-radius:12px;background:var(--brand);color:#04130B;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:600}
+  .crypto-step h5{font-size:.95rem;color:var(--dark)}
+  .crypto-step p{font-size:.82rem;line-height:1.7;color:var(--muted)}
+  .crypto-cta{background:linear-gradient(135deg,#0B3523,#16C784);color:#04130B;border:1px solid rgba(22,199,132,.25);border-radius:var(--brand-radius);padding:2.5rem}
+  .crypto-cta h1,.crypto-cta h2,.crypto-cta h3,.crypto-cta h4,.crypto-cta h5,.crypto-cta h6{color:#04130B}
+  .crypto-cta p{color:#123A29;font-size:.85rem;line-height:1.7}
+  .crypto-cta .btn-light{background: #0B110D;border-color:#0B110D;color:#F1F5F2}
+  .crypto-cta .btn-light:hover{background:#17221B;color:#F1F5F2}
+  @media(max-width:767.98px){.crypto-hero{padding:4.5rem 0}.crypto-title{font-size:2rem}.crypto-text{font-size:.88rem}.crypto-hero-card{padding:1.25rem}.crypto-card{padding:1.25rem}.crypto-cta{padding:1.5rem}}
+
+  #preloader{background-color:#050906;height:100%;width:100%;position:fixed;margin-top:0;top:0;z-index:9999}
+  #preloader .loader .loader-container{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:100px;height:100px;border:3px solid var(--line);border-radius:50%}
+  #preloader .loader .loader-container::before{position:absolute;content:"";display:block;top:50%;left:50%;transform:translate(-50%,-50%);width:100px;height:100px;border-top:3px solid var(--brand);border-radius:50%;animation:loaderspin 1.8s infinite ease-in-out}
+  #preloader .loader .loader-icon{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:80px;text-align:center}
+  #preloader .loader .loader-icon img{width:55px;height:55px;object-fit:contain;margin:0 auto;animation:loaderpulse alternate 900ms infinite}
+  @keyframes loaderspin{0%{transform:translate(-50%,-50%) rotate(0deg)}100%{transform:translate(-50%,-50%) rotate(360deg)}}
+  @keyframes loaderpulse{0%{transform:scale(1)}100%{transform:scale(1.2)}}
+
+  .ewp-live-support{position:fixed;left:22px;bottom:24px;z-index:9999;display:flex;flex-direction:column;align-items:flex-start;gap:10px;pointer-events:none}
+  .ewp-live-support-icon{pointer-events:auto;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--brand);color:#04130B;font-size:1.15rem;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.3);transition:.2s}
+  .ewp-live-support-icon:hover{background:var(--brand-hover);color:#04130B;transform:translateY(-2px)}
+  .ewp-live-support-box{width:235px;padding:14px;border:1px solid var(--line);border-radius:13px;background:#0B110D;box-shadow:0 10px 30px rgba(0,0,0,.35);opacity:0;visibility:hidden;transform:translateY(12px);pointer-events:none;transition:opacity .35s ease,transform .35s ease,visibility .35s ease}
+  .ewp-live-support-box.show{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto}
+  .ewp-live-support-message{display:flex;flex-direction:column;gap:3px;margin-bottom:11px}
+  .ewp-live-support-message strong{color:#F1F5F2;font-size:.72rem;font-weight:650}
+  .ewp-live-support-message span{color:#8A9C91;font-size:.58rem;line-height:1.5}
+  .ewp-live-support-btn{pointer-events:auto;display:flex;align-items:center;justify-content:center;width:100%;height:34px;border-radius:8px;background:var(--brand);color:#04130B;font-size:.58rem;font-weight:600;text-decoration:none;transition:.2s}
+  .ewp-live-support-btn:hover{background:var(--brand-hover);color:#04130B}
+  @media(max-width:575.98px){
+  .ewp-live-support{right:15px;bottom:78px}
+  .ewp-live-support-icon{width:50px;height:50px;font-size:1.05rem}
+  .ewp-live-support-box{width:220px}
+  }
+  </style>
+</head>
+<body>
+
+  <div id="preloader">
+    <div id="loader" class="loader">
+      <div class="loader-container">
+        <div class="loader-icon">
+          <img src="/img/og-image.png" alt="GlobalYieldFx">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg bg-white border-bottom fixed-top">
+    <div class="container py-2">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="/">
+        <img src="/img/logo.png" alt="GlobalYieldFx" style="height:35px;width:auto;object-fit:contain;">
+      </a>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto gap-lg-3">
+          <li class="nav-item"><a class="nav-link fw-medium" href="/index">Home</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="/about">About</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium active" href="/crypto-assets">Crypto Assets</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="/agriculture">Agriculture</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="/oil-and-gas">Oil &amp; Gas</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="/stock-market">Stock Market</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="/index#plans">Plans</a></li>
+        </ul>
+        <div class="d-flex flex-column flex-lg-row gap-2 mt-3 mt-lg-0">
+          <a href="/login" class="btn btn-light px-4">Sign In</a>
+          <a href="/signup" class="btn btn-brand px-4">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="shell-page">
+
+    <section class="crypto-hero">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7 crypto-hero-content" data-aos="fade-right">
+            <span class="crypto-badge"><i class="bi bi-currency-bitcoin"></i> Digital Asset Opportunities</span>
+            <h1 class="crypto-title fw-semibold mt-3 mb-3">Explore Opportunities in Crypto Assets</h1>
+            <p class="crypto-text mb-4">Crypto assets provide access to a growing digital financial market. GlobalYieldFx gives customers access to structured opportunities connected to the crypto asset market through a single investment platform.</p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="/signup" class="btn btn-brand">Start Investing</a>
+              <a href="/index#plans" class="btn btn-outline-light" style="border-radius:var(--brand-radius)">View Plans</a>
+            </div>
+          </div>
+          <div class="col-lg-5 crypto-hero-content" data-aos="fade-left">
+            <div class="crypto-hero-card">
+              <div class="crypto-hero-icon mb-3"><i class="bi bi-currency-bitcoin"></i></div>
+              <h5 class="fw-semibold mb-2">Digital asset exposure</h5>
+              <p class="small text-white-50 mb-0">Access crypto-focused investment opportunities while managing your activity from one account.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container py-lg-4">
+        <div class="row justify-content-center text-center mb-5">
+          <div class="col-lg-7" data-aos="fade-up">
+            <span class="brand-color fw-semibold small">THE CRYPTO MARKET</span>
+            <h2 class="fw-semibold mt-2 mb-3 text-white">Understanding Crypto Assets</h2>
+            <p class="section-text mb-0">Crypto assets are digital assets built around blockchain technology. Their market operates globally and can provide opportunities across different digital financial applications.</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4" data-aos="fade-up">
+            <div class="crypto-card">
+              <div class="crypto-card-icon mb-3"><i class="bi bi-globe2"></i></div>
+              <h5 class="fw-semibold">Global Market</h5>
+              <p class="mb-0">Crypto markets operate across borders, creating access to a global digital asset ecosystem.</p>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="crypto-card">
+              <div class="crypto-card-icon mb-3"><i class="bi bi-diagram-3"></i></div>
+              <h5 class="fw-semibold">Blockchain Technology</h5>
+              <p class="mb-0">Blockchain provides the underlying technology for many crypto assets and enables digital transactions across distributed networks.</p>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="crypto-card">
+              <div class="crypto-card-icon mb-3"><i class="bi bi-graph-up-arrow"></i></div>
+              <h5 class="fw-semibold">Market Opportunities</h5>
+              <p class="mb-0">Digital asset markets offer different opportunities while also carrying significant market volatility and risk.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-white">
+      <div class="container py-lg-4">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5" data-aos="fade-right">
+            <span class="brand-color fw-semibold small">WHY CRYPTO ASSETS</span>
+            <h2 class="section-title fw-semibold mt-2 mb-3">A Digital Market With New Possibilities</h2>
+            <p class="text-dark mb-0">The crypto ecosystem continues to develop across payments, digital ownership, decentralized applications and other blockchain-based use cases. Our platform provides a structured way for customers to participate in selected investment opportunities.</p>
+          </div>
+          <div class="col-lg-7">
+            <div class="row g-4">
+              <div class="col-sm-6" data-aos="fade-up">
+                <div class="crypto-card">
+                  <div class="crypto-card-icon mb-3"><i class="bi bi-lightning-charge"></i></div>
+                  <h5 class="fw-semibold">Fast-Moving Market</h5>
+                  <p class="mb-0">Crypto markets can change quickly, making market awareness and responsible investment important.</p>
+                </div>
+              </div>
+              <div class="col-sm-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="crypto-card">
+                  <div class="crypto-card-icon mb-3"><i class="bi bi-shield-check"></i></div>
+                  <h5 class="fw-semibold">Structured Access</h5>
+                  <p class="mb-0">Our platform brings investment activity together under one customer account and management interface.</p>
+                </div>
+              </div>
+              <div class="col-sm-6" data-aos="fade-up" data-aos-delay="150">
+                <div class="crypto-card">
+                  <div class="crypto-card-icon mb-3"><i class="bi bi-bar-chart-line"></i></div>
+                  <h5 class="fw-semibold">Market Participation</h5>
+                  <p class="mb-0">Customers can select from available investment opportunities according to the plans and options provided.</p>
+                </div>
+              </div>
+              <div class="col-sm-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="crypto-card">
+                  <div class="crypto-card-icon mb-3"><i class="bi bi-wallet2"></i></div>
+                  <h5 class="fw-semibold">One Account</h5>
+                  <p class="mb-0">Manage deposits, investment activity and account information from one central platform.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container py-lg-4">
+        <div class="row justify-content-center text-center mb-5">
+          <div class="col-lg-7" data-aos="fade-up">
+            <span class="brand-color fw-semibold small">HOW IT WORKS</span>
+            <h2 class="fw-semibold mt-2 mb-3 text-white">Getting Started With Crypto Investments</h2>
+            <p class="section-text mb-0">The process is designed to keep your investment activity simple and accessible from one account.</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3" data-aos="fade-up">
+            <div class="crypto-step">
+              <span class="crypto-step-number">01</span>
+              <h5 class="fw-semibold text-white">Create an Account</h5>
+              <p class="mb-0">Create your GlobalYieldFx account and complete the required account setup.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+            <div class="crypto-step">
+              <span class="crypto-step-number">02</span>
+              <h5 class="fw-semibold text-white">Choose a Plan</h5>
+              <p class="mb-0">Review the available plans and select the option that matches your investment goals.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+            <div class="crypto-step">
+              <span class="crypto-step-number">03</span>
+              <h5 class="fw-semibold text-white">Fund Your Account</h5>
+              <p class="mb-0">Fund your account through the available payment methods and begin your investment activity.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+            <div class="crypto-step">
+              <span class="crypto-step-number">04</span>
+              <h5 class="fw-semibold text-white">Manage Your Investment</h5>
+              <p class="mb-0">Monitor your account and manage your investment activity through the customer dashboard.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-white">
+      <div class="container py-lg-4">
+        <div class="crypto-cta" data-aos="fade-up">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <h2 class="h3 fw-semibold mb-2 text-white">Ready to explore crypto asset opportunities?</h2>
+              <p class="mb-0 text-white">Create your GlobalYieldFx account and explore the investment options available through the platform.</p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a href="/signup" class="btn btn-light px-4">Create Account</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <div class="d-flex align-items-center gap-2 text-white mb-3">
+            <img src="/img/logo2.png" alt="GlobalYieldFx" style="height:35px;width:auto;object-fit:contain;">
+          </div>
+          <p class="small text-white-50 mb-0">An investment platform providing access to opportunities across agriculture, gold, stocks, crypto assets and short-term financing.</p>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h6 class="text-white">Company</h6>
+          <a href="/" class="d-block text-white-50 text-decoration-none small mb-2">Home</a>
+          <a href="/about" class="d-block text-white-50 text-decoration-none small mb-2">About</a>
+          <a href="/index#plans" class="d-block text-white-50 text-decoration-none small mb-2">Plans</a>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h6 class="text-white">Investments</h6>
+          <a href="/crypto-assets" class="d-block text-white-50 text-decoration-none small mb-2">Crypto Assets</a>
+          <a href="/agriculture" class="d-block text-white-50 text-decoration-none small mb-2">Agriculture</a>
+          <a href="/oil-and-gas" class="d-block text-white-50 text-decoration-none small mb-2">Oil &amp; Gas</a>
+          <a href="/stock-market" class="d-block text-white-50 text-decoration-none small mb-2">Stock Market</a>
+          <a href="/gold" class="d-block text-white-50 text-decoration-none small mb-2">Gold</a>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <h6 class="text-white">Your Goals. Our Commitment.</h6>
+          <p class="small text-white-50 mb-0">We provide an investment platform where customers can choose plans and manage their investment activity through one account.</p>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <div class="d-flex flex-column flex-md-row justify-content-between gap-2 small text-white-50">
+        <span>© 2026 GlobalYieldFx. All rights reserved.</span>
+        <span><a href="/privacy" class="text-white-50 text-decoration-none">Privacy</a> · <a href="/terms" class="text-white-50 text-decoration-none">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+
+    
+  <div class="ewp-live-support">
+      <div class="ewp-live-support-box">
+          <div class="ewp-live-support-message">
+              <strong>Do you need help?</strong>
+              <span>Create an account to access our support team, or contact us directly on WhatsApp.</span>
+          </div>
+          <div class="d-flex gap-2 flex-wrap">
+              <a href="/signup" class="ewp-live-support-btn">Create my account</a>
+              <a href="https://wa.me/447536636749" target="_blank" rel="noopener" class="ewp-live-support-btn" style="background:#fff!important;color:#555!important;border:1px solid #555!important;">
+                  <i class="bi bi-whatsapp me-1"></i> WhatsApp
+              </a>
+          </div>
+      </div>
+      <a href="#" class="ewp-live-support-icon" aria-label="Live support">
+          <i class="bi bi-chat-dots-fill"></i>
+      </a>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script>
+  function preloader(){$('#preloader').delay(0).fadeOut();}
+  $(window).on('load',function(){preloader();});
+  </script>
+  <script>
+  AOS.init({once:true,offset:80,duration:500,easing:'ease-out-cubic'});
+  </script>
+  <script>
+  (() => {
+      const box = document.querySelector('.ewp-live-support-box');
+      const icon = document.querySelector('.ewp-live-support-icon');
+      if (!box || !icon) return;
+
+      let timer;
+
+      const showBox = () => {
+          box.classList.add('show');
+          clearTimeout(timer);
+          timer = setTimeout(() => box.classList.remove('show'), 7000);
+      };
+
+      const toggleBox = () => {
+          if (box.classList.contains('show')) {
+              box.classList.remove('show');
+              clearTimeout(timer);
+          } else {
+              showBox();
+          }
+      };
+
+      icon.addEventListener('click', e => {
+          e.preventDefault();
+          toggleBox();
+      });
+
+      setTimeout(showBox, 3500);
+      setInterval(showBox, 18000);
+  })();
+  </script>
+</body>
+</html>

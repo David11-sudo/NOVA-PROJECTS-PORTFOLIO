@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agriculture Investments | GlobalYieldFx</title>
+  <meta name="title" content="Agriculture Investments | GlobalYieldFx">
+  <meta name="description" content="Learn how GlobalYieldFx deploys investment funds into agriculture-related activities as part of its diversified investment strategies.">
+  <meta name="image" content="/img/og-image.png">
+  <meta property="og:title" content="Agriculture Investments | GlobalYieldFx">
+  <meta property="og:description" content="Learn how GlobalYieldFx deploys investment funds into agriculture-related activities as part of its diversified investment strategies.">
+  <meta property="og:url" content="https://globalyeildfx.org/agriculture">
+  <meta property="og:image" content="https://globalyeildfx.org/img/og-image.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Agriculture Investments | GlobalYieldFx">
+  <meta name="twitter:description" content="Learn how GlobalYieldFx deploys investment funds into agriculture-related activities as part of its diversified investment strategies.">
+  <meta name="twitter:image" content="https://globalyeildfx.org/img/og-image.png">
+  <link rel="canonical" href="https://globalyeildfx.org/agriculture">
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="manifest" href="/site.webmanifest">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <style>
+  html{overflow-x:hidden;scroll-behavior:smooth}
+  :root{--brand:#16C784;--brand-hover:#10A86B;--brand-secondary:#071B12;--brand-radius:15px;--dark:#F1F5F2;--nav-text:#000;--body-bg:#050906;--muted:#8A9C91;--soft:rgba(22,199,132,.09);--line:rgba(255,255,255,.1);--footer-text:#8A9C91;--white:#0B110D;--white-soft:rgba(255,255,255,.82);--agri-dark:#050906;--agri-dark-soft:#071B12;--agri-line:rgba(22,199,132,.2);--agri-glow:rgba(22,199,132,.1);--card-shadow:rgba(0,0,0,.25);--success:#16C784;--success-soft:rgba(22,199,132,.12);--gold:#FFC857;--gold-soft:rgba(255,200,87,.12);--bs-body-font-family:"Poppins",Montserrat,sans-serif}
+  body{background:var(--body-bg);overflow-x:hidden;color:var(--dark);font-family:var(--bs-body-font-family)}
+  .brand-color{color:var(--brand)}
+  .btn-brand{background:var(--brand);border-color:var(--brand);color:#04130B;border-radius:var(--brand-radius)}
+  .btn-light{border-radius:var(--brand-radius);background:#17221B;border-color:rgba(255,255,255,.12);color:var(--dark)}
+  .btn-brand,.btn-light{padding:.55rem 1.15rem;font-size:.82rem}
+  .btn-brand:hover{background:var(--brand-hover);border-color:var(--brand-hover);color:#04130B}
+  .btn-light:hover{background:#202E25;border-color:rgba(22,199,132,.3);color:var(--dark)}
+  .nav-link{color:var(--nav-text)!important}
+  .nav-link:hover,.nav-link.active{color:var(--brand)!important}
+  .navbar-nav .nav-link{font-size:.82rem!important}
+  .footer{background:#030604;color:var(--footer-text)}
+  .shell-page{padding-top:74px}
+
+  .agri-hero{background:var(--agri-dark);color:var(--dark);position:relative;overflow:hidden;padding:5.5rem 0 5rem}
+  .agri-hero::before{content:"";position:absolute;width:520px;height:520px;border:1px solid var(--agri-line);border-radius:50%;right:-180px;top:-240px}
+  .agri-hero::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:var(--agri-glow);left:-120px;bottom:-170px}
+  .agri-hero-inner{position:relative;z-index:1}
+  .agri-kicker{font-size:.72rem;color:var(--brand);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+  .agri-title{font-size:clamp(2.1rem,4.5vw,3.5rem);line-height:1.1;letter-spacing:-.035em;max-width:760px;color:#F1F5F2}
+  .agri-intro{max-width:700px;color:var(--muted);font-size:.93rem;line-height:1.85}
+  .agri-hero-points{border-top:1px solid var(--agri-line);margin-top:2rem;padding-top:1.25rem}
+  .agri-hero-point{font-size:.78rem;color:var(--muted)}
+  .agri-hero-point i{color:var(--brand)}
+  .section-label{font-size:.7rem;color:var(--brand);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+  .section-title{font-size:clamp(1.65rem,3vw,2.35rem);letter-spacing:-.025em;color:var(--dark)}
+  .section-text{color:var(--muted);font-size:.88rem;line-height:1.8}
+  .agri-model{background:#0B110D;color:#F1F5F2;border:1px solid var(--line);border-radius:var(--brand-radius);padding:1.5rem;height:100%}
+  .agri-model-icon{width:46px;height:46px;border-radius:13px;background:var(--soft);color:var(--brand);display:flex;align-items:center;justify-content:center;font-size:1.25rem}
+  .agri-model h5{font-size:.98rem;color:#F1F5F2}
+  .agri-model p{font-size:.8rem;color:var(--muted);line-height:1.75}
+  .agri-revenue{background:#071B12;color:#F1F5F2;border:1px solid var(--agri-line);border-radius:var(--brand-radius);padding:2.5rem}
+  .agri-revenue h3{font-size:1.55rem;color:#F1F5F2}
+  .agri-revenue p{font-size:.82rem;color:var(--muted);line-height:1.8}
+  .revenue-item{border-top:1px solid var(--agri-line);padding-top:1rem;margin-top:1rem}
+  .revenue-item i{color:var(--brand);font-size:1.1rem}
+  .revenue-item h6{font-size:.84rem;color:#F1F5F2}
+  .revenue-item p{font-size:.76rem;margin:0}
+  .agri-flow{position:relative}
+  .agri-flow-item{height:100%;background:#0B110D;color:#F1F5F2;border:1px solid var(--line);border-radius:var(--brand-radius);padding:1.4rem}
+  .agri-flow-number{width:36px;height:36px;border-radius:11px;background:var(--brand);color:#04130B;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:600;margin-bottom:1rem}
+  .agri-flow-item h6{font-size:.86rem;color:#F1F5F2}
+  .agri-flow-item p{font-size:.77rem;color:var(--muted);line-height:1.7;margin:0}
+  .agri-note{background:rgba(22,199,132,.09);border:1px solid var(--agri-line);border-radius:var(--brand-radius);padding:1.5rem}
+  .agri-note i{color:var(--brand);font-size:1.3rem}
+  .agri-note p{font-size:.78rem;color:var(--muted);line-height:1.75;margin:0}
+  .agri-cta{border:1px solid var(--line);background:#0B110D;color:#F1F5F2;border-radius:var(--brand-radius);padding:2.25rem}
+  .agri-cta h1,.agri-cta h2,.agri-cta h3,.agri-cta h4,.agri-cta h5,.agri-cta h6{color:#F1F5F2}
+  .agri-cta p{font-size:.82rem;color:var(--muted);line-height:1.7}
+  @media(max-width:767.98px){.agri-hero{padding:4.5rem 0}.agri-title{font-size:2rem}.agri-intro{font-size:.87rem}.agri-revenue,.agri-cta{padding:1.5rem}.agri-model,.agri-flow-item{padding:1.25rem}}
+
+  #preloader{background-color:#050906;height:100%;width:100%;position:fixed;margin-top:0;top:0;z-index:9999}
+  #preloader .loader .loader-container{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:100px;height:100px;border:3px solid var(--line);border-radius:50%}
+  #preloader .loader .loader-container::before{position:absolute;content:"";display:block;top:50%;left:50%;transform:translate(-50%,-50%);width:100px;height:100px;border-top:3px solid var(--brand);border-radius:50%;animation:loaderspin 1.8s infinite ease-in-out}
+  #preloader .loader .loader-icon{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:80px;text-align:center}
+  #preloader .loader .loader-icon img{width:55px;height:55px;object-fit:contain;margin:0 auto;animation:loaderpulse alternate 900ms infinite}
+  @keyframes loaderspin{0%{transform:translate(-50%,-50%) rotate(0deg)}100%{transform:translate(-50%,-50%) rotate(360deg)}}
+  @keyframes loaderpulse{0%{transform:scale(1)}100%{transform:scale(1.2)}}
+
+  .ewp-live-support{position:fixed;left:22px;bottom:24px;z-index:9999;display:flex;flex-direction:column;align-items:flex-start;gap:10px;pointer-events:none}
+  .ewp-live-support-icon{pointer-events:auto;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--brand);color:#04130B;font-size:1.15rem;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.3);transition:.2s}
+  .ewp-live-support-icon:hover{background:var(--brand-hover);color:#04130B;transform:translateY(-2px)}
+  .ewp-live-support-box{width:235px;padding:14px;border:1px solid var(--line);border-radius:13px;background:#0B110D;box-shadow:0 10px 30px rgba(0,0,0,.35);opacity:0;visibility:hidden;transform:translateY(12px);pointer-events:none;transition:opacity .35s ease,transform .35s ease,visibility .35s ease}
+  .ewp-live-support-box.show{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto}
+  .ewp-live-support-message{display:flex;flex-direction:column;gap:3px;margin-bottom:11px}
+  .ewp-live-support-message strong{color:#F1F5F2;font-size:.72rem;font-weight:650}
+  .ewp-live-support-message span{color:#8A9C91;font-size:.58rem;line-height:1.5}
+  .ewp-live-support-btn{pointer-events:auto;display:flex;align-items:center;justify-content:center;width:100%;height:34px;border-radius:8px;background:var(--brand);color:#04130B;font-size:.58rem;font-weight:600;text-decoration:none;transition:.2s}
+  .ewp-live-support-btn:hover{background:var(--brand-hover);color:#04130B}
+  @media(max-width:575.98px){
+  .ewp-live-support{right:15px;bottom:78px}
+  .ewp-live-support-icon{width:50px;height:50px;font-size:1.05rem}
+  .ewp-live-support-box{width:220px}
+  }
+  </style>
+</head>
+<body>
+
+  <div id="preloader">
+    <div id="loader" class="loader">
+      <div class="loader-container">
+        <div class="loader-icon">
+          <img src="/img/og-image.png" alt="GlobalYieldFx">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg bg-white border-bottom fixed-top">
+    <div class="container py-2">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="/">
+        <img src="/img/logo.png" alt="GlobalYieldFx" style="height:35px;width:auto;object-fit:contain;">
+      </a>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto gap-lg-3">
+          <li class="nav-item"><a class="nav-link fw-medium" href="/index">Home</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="/about">About</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="/crypto-assets">Crypto Assets</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium active" href="/agriculture">Agriculture</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="/oil-and-gas">Oil &amp; Gas</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="/stock-market">Stock Market</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="/index#plans">Plans</a></li>
+        </ul>
+        <div class="d-flex flex-column flex-lg-row gap-2 mt-3 mt-lg-0">
+          <a href="/login" class="btn btn-light px-4">Sign In</a>
+          <a href="/signup" class="btn btn-brand px-4">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="shell-page">
+
+    <section class="agri-hero">
+      <div class="container agri-hero-inner">
+        <div class="row">
+          <div class="col-lg-9" data-aos="fade-up">
+            <span class="agri-kicker">One of our investment sectors</span>
+            <h1 class="agri-title fw-semibold mt-3 mb-3">How Agriculture Fits Into Our Investment Strategy</h1>
+            <p class="agri-intro mb-0">When customers invest through an GlobalYieldFx plan, the company deploys investment funds across selected sectors and opportunities. Agriculture is one of those sectors, where funds can be directed toward activities connected to agricultural production, commodities, supply and trade.</p>
+            <div class="agri-hero-points d-flex flex-column flex-sm-row gap-3 gap-lg-5">
+              <span class="agri-hero-point"><i class="bi bi-check-circle-fill me-2"></i>Company-managed investments</span>
+              <span class="agri-hero-point"><i class="bi bi-check-circle-fill me-2"></i>Real-sector opportunities</span>
+              <span class="agri-hero-point"><i class="bi bi-check-circle-fill me-2"></i>Diversified allocation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container py-lg-4">
+        <div class="row align-items-end g-4 mb-5">
+          <div class="col-lg-7" data-aos="fade-right">
+            <span class="section-label">The investment model</span>
+            <h2 class="section-title fw-semibold mt-2 mb-3">Customers invest in plans. The company puts the capital to work.</h2>
+          </div>
+          <div class="col-lg-5" data-aos="fade-left">
+            <p class="section-text mb-0">Customers do not need to manage farms, commodities or agricultural operations themselves. GlobalYieldFx manages the deployment of investment capital according to the strategies and opportunities available to the company.</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4" data-aos="fade-up">
+            <div class="agri-model">
+              <div class="agri-model-icon mb-3"><i class="bi bi-wallet2"></i></div>
+              <h5 class="fw-semibold">Customer Investment</h5>
+              <p class="mb-0">A customer selects an available investment plan and commits funds according to the terms of that plan.</p>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="agri-model">
+              <div class="agri-model-icon mb-3"><i class="bi bi-diagram-3"></i></div>
+              <h5 class="fw-semibold">Capital Allocation</h5>
+              <p class="mb-0">The company allocates investment capital across selected business and investment opportunities, including agriculture where applicable.</p>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="agri-model">
+              <div class="agri-model-icon mb-3"><i class="bi bi-arrow-repeat"></i></div>
+              <h5 class="fw-semibold">Investment Proceeds</h5>
+              <p class="mb-0">Revenue and proceeds generated from the underlying activities contribute to the company's overall investment performance and ability to meet plan obligations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-white">
+      <div class="container py-lg-4">
+        <div class="agri-revenue" data-aos="fade-up">
+          <div class="row g-5 align-items-start">
+            <div class="col-lg-5">
+              <span class="section-label">Where the revenue comes from</span>
+              <h3 class="fw-semibold mt-2 mb-3">How agriculture can generate investment revenue</h3>
+              <p class="mb-0">The agricultural sector contains several commercial activities. Depending on the investment strategy and opportunity, company capital may participate in activities that generate revenue through the production, movement or sale of agricultural products.</p>
+            </div>
+            <div class="col-lg-7">
+              <div class="row g-4">
+                <div class="col-sm-6">
+                  <div class="revenue-item mt-0 pt-0 border-0">
+                    <i class="bi bi-flower1 d-block mb-2"></i>
+                    <h6 class="fw-semibold">Agricultural Production</h6>
+                    <p>Funds may support productive agricultural activities where revenue is generated from the output produced and sold.</p>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="revenue-item mt-0 pt-0 border-0">
+                    <i class="bi bi-box-seam d-block mb-2"></i>
+                    <h6 class="fw-semibold">Commodity Activities</h6>
+                    <p>Investment opportunities can be connected to the buying, handling or trading of agricultural commodities.</p>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="revenue-item">
+                    <i class="bi bi-truck d-block mb-2"></i>
+                    <h6 class="fw-semibold">Supply & Distribution</h6>
+                    <p>Capital can support commercial activities involved in moving agricultural products from producers to markets.</p>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="revenue-item">
+                    <i class="bi bi-shop d-block mb-2"></i>
+                    <h6 class="fw-semibold">Market Sales</h6>
+                    <p>Revenue may arise from the sale of agricultural products and commodities through relevant market channels.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container py-lg-4">
+        <div class="row justify-content-center text-center mb-5">
+          <div class="col-lg-7" data-aos="fade-up">
+            <span class="section-label">From investment to revenue</span>
+            <h2 class="section-title fw-semibold mt-2 mb-3">How the agricultural strategy works</h2>
+            <p class="section-text mb-0">The underlying agricultural activity is managed as part of the company's broader investment strategy rather than by individual customers.</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3" data-aos="fade-up">
+            <div class="agri-flow-item">
+              <div class="agri-flow-number">01</div>
+              <h6 class="fw-semibold">Investment Plans</h6>
+              <p>Customers choose an available plan and provide investment capital according to its terms.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+            <div class="agri-flow-item">
+              <div class="agri-flow-number">02</div>
+              <h6 class="fw-semibold">Capital Deployment</h6>
+              <p>The company determines how capital is deployed across its selected investment strategies and opportunities.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+            <div class="agri-flow-item">
+              <div class="agri-flow-number">03</div>
+              <h6 class="fw-semibold">Business Activity</h6>
+              <p>Agricultural capital may be used in production, commodity, supply, distribution or related commercial activities.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+            <div class="agri-flow-item">
+              <div class="agri-flow-number">04</div>
+              <h6 class="fw-semibold">Revenue & Obligations</h6>
+              <p>Generated proceeds contribute to the company's investment performance and its ability to fulfil applicable plan obligations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-white">
+      <div class="container py-lg-4">
+        <div class="row justify-content-center">
+          <div class="col-lg-9" data-aos="fade-up">
+            <div class="agri-note d-flex gap-3 align-items-start">
+              <i class="bi bi-info-circle-fill"></i>
+              <p>Agricultural investment involves commercial and market risks. Production conditions, commodity prices, operating costs, demand and other factors can affect investment performance. The agricultural activities described on this page represent areas in which company investment capital may be deployed as part of its broader strategy; they do not mean that customers directly own or operate the underlying agricultural assets.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container py-lg-4">
+        <div class="agri-cta" data-aos="fade-up">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <span class="section-label">Explore GlobalYieldFx</span>
+              <h2 class="h3 fw-semibold mt-2 mb-2">Choose an investment plan and let the company put your capital to work.</h2>
+              <p class="mb-0">Explore the available plans and learn how your investment can participate in the company's broader investment strategies.</p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a href="/index#plans" class="btn btn-brand me-1">View Plans</a>
+              <a href="/signup" class="btn btn-light">Create Account</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <div class="d-flex align-items-center gap-2 text-white mb-3">
+            <img src="/img/logo2.png" alt="GlobalYieldFx" style="height:35px;width:auto;object-fit:contain;">
+          </div>
+          <p class="small text-white-50 mb-0">An investment platform providing access to opportunities across agriculture, gold, stocks, crypto assets and short-term financing.</p>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h6 class="text-white">Company</h6>
+          <a href="/" class="d-block text-white-50 text-decoration-none small mb-2">Home</a>
+          <a href="/about" class="d-block text-white-50 text-decoration-none small mb-2">About</a>
+          <a href="/index#plans" class="d-block text-white-50 text-decoration-none small mb-2">Plans</a>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h6 class="text-white">Investments</h6>
+          <a href="/crypto-assets" class="d-block text-white-50 text-decoration-none small mb-2">Crypto Assets</a>
+          <a href="/agriculture" class="d-block text-white-50 text-decoration-none small mb-2">Agriculture</a>
+          <a href="/oil-and-gas" class="d-block text-white-50 text-decoration-none small mb-2">Oil &amp; Gas</a>
+          <a href="/stock-market" class="d-block text-white-50 text-decoration-none small mb-2">Stock Market</a>
+          <a href="/gold" class="d-block text-white-50 text-decoration-none small mb-2">Gold</a>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <h6 class="text-white">Your Goals. Our Commitment.</h6>
+          <p class="small text-white-50 mb-0">We provide an investment platform where customers can choose plans and manage their investment activity through one account.</p>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <div class="d-flex flex-column flex-md-row justify-content-between gap-2 small text-white-50">
+        <span>© 2026 GlobalYieldFx. All rights reserved.</span>
+        <span><a href="/privacy" class="text-white-50 text-decoration-none">Privacy</a> · <a href="/terms" class="text-white-50 text-decoration-none">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="ewp-live-support">
+      <div class="ewp-live-support-box">
+          <div class="ewp-live-support-message">
+              <strong>Do you need help?</strong>
+              <span>Create an account to access our support team, or contact us directly on WhatsApp.</span>
+          </div>
+          <div class="d-flex gap-2 flex-wrap">
+              <a href="/signup" class="ewp-live-support-btn">Create my account</a>
+              <a href="https://wa.me/447536636749" target="_blank" rel="noopener" class="ewp-live-support-btn" style="background:#fff!important;color:#555!important;border:1px solid #555!important;">
+                  <i class="bi bi-whatsapp me-1"></i> WhatsApp
+              </a>
+          </div>
+      </div>
+      <a href="#" class="ewp-live-support-icon" aria-label="Live support">
+          <i class="bi bi-chat-dots-fill"></i>
+      </a>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script>
+  function preloader(){$('#preloader').delay(0).fadeOut();}
+  $(window).on('load',function(){preloader();});
+  </script>
+  <script>
+  AOS.init({once:true,offset:80,duration:500,easing:'ease-out-cubic'});
+  </script>
+
+  <script>
+  (() => {
+      const box = document.querySelector('.ewp-live-support-box');
+      const icon = document.querySelector('.ewp-live-support-icon');
+      if (!box || !icon) return;
+
+      let timer;
+
+      const showBox = () => {
+          box.classList.add('show');
+          clearTimeout(timer);
+          timer = setTimeout(() => box.classList.remove('show'), 7000);
+      };
+
+      const toggleBox = () => {
+          if (box.classList.contains('show')) {
+              box.classList.remove('show');
+              clearTimeout(timer);
+          } else {
+              showBox();
+          }
+      };
+
+      icon.addEventListener('click', e => {
+          e.preventDefault();
+          toggleBox();
+      });
+
+      setTimeout(showBox, 3500);
+      setInterval(showBox, 18000);
+  })();
+  </script>
+</body>
+</html>

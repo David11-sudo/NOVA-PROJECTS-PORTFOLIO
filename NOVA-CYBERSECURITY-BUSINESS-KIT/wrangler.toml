@@ -1,0 +1,23 @@
+name = "nova-business-security-assessment"
+main = "worker.js"
+compatibility_date = "2026-11-23"
+
+[assets]
+directory = "."
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "nova-business-security-assessment"
+database_id = "c424a386-27fc-4215-b324-e897a3bb25c3"
+
+[vars]
+PRODUCT_NAME = "NOVA Business Security Assessment"
+PRODUCT_PRICE_NGN = "5000"
+PRODUCT_CURRENCY = "NGN"
+APP_BASE_URL = "https://nova-business-security-tech.nova-cybertech.workers.dev"
+PAYSTACK_SECRET_KEY = "sk_test_0be7073e373ded76561ef82537502814eddb6477"
+SESSION_SECRET = "nova security business"
+
+
